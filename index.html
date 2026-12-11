@@ -1,0 +1,2839 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uriri High School (St. Pius Uriri Boys' High School) | Education Is Light</title>
+  <meta
+    name="description"
+    content="Official institutional website of St. Pius Uriri Boys' High School (Uriri High School) in Uriri, Migori County, Kenya. Guided by the motto Education Is Light."
+  />
+  <meta
+    name="keywords"
+    content="Uriri High School, St. Pius Uriri Boys High School, Migori County Kenya, Education Is Light, Secondary School Kenya"
+  />
+
+  <!-- Google Fonts: Merriweather for headings & institutional statements, Source Sans 3 for body & UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#0C192B',
+              900: '#142B49',
+              800: '#1C395E',
+              700: '#274B78',
+              100: '#E8EEF5',
+            },
+            burgundy: {
+              900: '#591620',
+              800: '#701D29',
+              700: '#8B2635',
+              600: '#A33041',
+              100: '#F7E8EA',
+            },
+            ivory: {
+              50: '#FAF8F4',
+              100: '#F6F3EC',
+              200: '#ECE7DC',
+              300: '#DDD6C6',
+            },
+            silver: {
+              300: '#C7CCD2',
+              400: '#A8ADB4',
+              500: '#7B828C',
+            },
+            gold: {
+              400: '#C9B180',
+              500: '#B69A63',
+              600: '#987E49',
+            },
+            charcoal: {
+              900: '#1E232A',
+              700: '#353C46',
+              600: '#4D5562',
+              500: '#656E7C',
+            },
+          },
+          fontFamily: {
+            serif: ['"Merriweather"', 'Georgia', '"Times New Roman"', 'serif'],
+            sans: ['"Source Sans 3"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          letterSpacing: {
+            editorial: '0.15em',
+            nav: '0.11em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --color-navy: #142B49;
+      --color-navy-deep: #0C192B;
+      --color-burgundy: #8B2635;
+      --color-burgundy-dark: #6D1C28;
+      --color-ivory: #F6F3EC;
+      --color-silver: #A8ADB4;
+      --color-gold: #B69A63;
+      --color-charcoal: #1E232A;
+      --color-white: #FFFFFF;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    html.text-scale-large {
+      font-size: 18px;
+    }
+
+    html.text-scale-xlarge {
+      font-size: 20px;
+    }
+
+    body {
+      background-color: var(--color-ivory);
+      color: var(--color-charcoal);
+      font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Merriweather', Georgia, serif;
+    }
+
+    /* Accessibility Modes */
+    body.mode-high-contrast,
+    body.mode-high-contrast section,
+    body.mode-high-contrast article,
+    body.mode-high-contrast figure,
+    body.mode-high-contrast .surface-card {
+      background-color: #FFFFFF !important;
+      color: #000000 !important;
+      border-color: #000000 !important;
+    }
+
+    body.mode-high-contrast header,
+    body.mode-high-contrast footer,
+    body.mode-high-contrast .navy-band {
+      background-color: #000000 !important;
+      color: #FFFFFF !important;
+    }
+
+    body.mode-dark {
+      background-color: #0E1726 !important;
+      color: #F4F1EA !important;
+    }
+
+    body.mode-dark .bg-white,
+    body.mode-dark .bg-ivory-100,
+    body.mode-dark .bg-ivory-50 {
+      background-color: #152236 !important;
+      color: #F4F1EA !important;
+      border-color: #2B3F5E !important;
+    }
+
+    body.mode-dark .text-navy-900,
+    body.mode-dark .text-charcoal-900,
+    body.mode-dark .text-charcoal-700,
+    body.mode-dark .text-charcoal-600 {
+      color: #F4F1EA !important;
+    }
+
+    body.mode-underline-links a,
+    body.mode-underline-links button {
+      text-decoration: underline !important;
+      text-underline-offset: 4px;
+    }
+
+    body.mode-reading-spacing p,
+    body.mode-reading-spacing li {
+      line-height: 1.95 !important;
+      letter-spacing: 0.03em !important;
+      word-spacing: 0.08em !important;
+    }
+
+    body.mode-reduced-motion *,
+    body.mode-reduced-motion *::before,
+    body.mode-reduced-motion *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Subtle Heritage Rule */
+    .heritage-divider {
+      height: 10px;
+      width: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg width='56' height='10' viewBox='0 0 56 10' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 5H22L26 1.5L30 5L26 8.5L22 5M30 5H36L40 1.5L44 5L40 8.5L36 5M44 5H56' stroke='%23B69A63' stroke-opacity='0.6' stroke-width='1'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+    }
+
+    /* Rectangular Institutional Buttons — Strictly Zero Arrows or Icons */
+    .btn-burgundy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #8B2635;
+      color: #FFFFFF;
+      border: 1px solid #8B2635;
+      padding: 0.85rem 1.75rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-burgundy:hover,
+    .btn-burgundy:focus-visible {
+      background-color: #6D1C28;
+      border-color: #B69A63;
+      color: #FFFFFF;
+      outline: 2px solid #B69A63;
+      outline-offset: 2px;
+    }
+
+    .btn-navy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #142B49;
+      color: #FFFFFF;
+      border: 1px solid #142B49;
+      padding: 0.85rem 1.75rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-navy:hover,
+    .btn-navy:focus-visible {
+      background-color: #0C192B;
+      border-color: #B69A63;
+      color: #FFFFFF;
+      outline: 2px solid #B69A63;
+      outline-offset: 2px;
+    }
+
+    .btn-gold-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(20, 43, 73, 0.58);
+      color: #FFFFFF;
+      border: 1px solid #B69A63;
+      padding: 0.85rem 1.75rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-gold-ghost:hover,
+    .btn-gold-ghost:focus-visible {
+      background-color: #142B49;
+      border-color: #FFFFFF;
+      color: #FFFFFF;
+      outline: 2px solid #B69A63;
+      outline-offset: 2px;
+    }
+
+    .btn-bordered-navy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: transparent;
+      color: #142B49;
+      border: 1px solid #142B49;
+      padding: 0.72rem 1.45rem;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-bordered-navy:hover,
+    .btn-bordered-navy:focus-visible {
+      background-color: #142B49;
+      color: #FFFFFF;
+      outline: 2px solid #B69A63;
+      outline-offset: 2px;
+    }
+
+    .text-action-link {
+      display: inline-block;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8B2635;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #B69A63;
+      transition: color 0.22s ease, border-color 0.22s ease;
+      cursor: pointer;
+    }
+
+    .text-action-link:hover,
+    .text-action-link:focus-visible {
+      color: #142B49;
+      border-bottom-color: #142B49;
+    }
+
+    /* Mega-Menu Dropdown Transition */
+    .mega-dropdown-panel {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+    }
+
+    .nav-item-mega:hover .mega-dropdown-panel,
+    .nav-item-mega:focus-within .mega-dropdown-panel,
+    .nav-item-mega.mega-open .mega-dropdown-panel {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* Hero Slider */
+    .hero-slide {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.85s ease, visibility 0.85s ease;
+    }
+
+    .hero-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .hero-slide.is-active .hero-photo {
+      transform: scale(1.03);
+    }
+
+    .hero-photo {
+      transform: scale(1);
+      transition: transform 7s ease-out;
+    }
+
+    /* Editorial Photo Zoom */
+    .editorial-media {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .editorial-frame:hover .editorial-media {
+      transform: scale(1.03);
+    }
+
+    /* Scroll Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* CMS Editable Placeholder Highlight */
+    body.cms-edit-highlight [data-editable-slot] {
+      outline: 1px dashed #8B2635;
+      background-color: rgba(182, 154, 99, 0.15);
+      padding-left: 4px;
+      padding-right: 4px;
+    }
+  </style>
+</head>
+<body class="selection:bg-navy-900 selection:text-white">
+
+  <!-- =====================================================================
+1. TOP INSTITUTIONAL INFORMATION BAR
+  ====================================================================== -->
+  <div class="navy-band bg-navy-950 text-ivory-200 border-b border-gold-500/40 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1.5">
+        <span class="text-[11px] text-silver-300" data-editable-slot>
+          Tel: <strong class="text-white font-semibold">+254 (0) 700 000 000 (Demo Contact)</strong>
+        </span>
+        <span class="hidden sm:inline text-silver-400/35">|</span>
+        <span class="text-[11px] text-silver-300" data-editable-slot>
+          Email: <strong class="text-white font-semibold">info@uririhighschool.ac.ke (Demo Email)</strong>
+        </span>
+        <span class="hidden md:inline text-silver-400/35">|</span>
+        <span class="hidden md:inline text-[11px] text-gold-400 font-medium">
+          Uriri, Migori County, Kenya
+        </span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 text-[11px]">
+        <a href="#notices" class="hidden lg:inline-block text-gold-400 hover:text-white uppercase tracking-wider text-[10px] font-semibold">
+          Announcement: Official Term Calendar &amp; Notices
+        </a>
+        <span class="hidden lg:inline text-silver-400/35">|</span>
+        <div class="flex items-center gap-3 text-[10px] uppercase tracking-wider text-silver-300">
+          <a href="#contact" class="hover:text-gold-400 transition-colors">Facebook (Demo Link)</a>
+          <span>&bull;</span>
+          <a href="#contact" class="hover:text-gold-400 transition-colors">X (Demo Link)</a>
+        </div>
+        <span class="text-silver-400/35">|</span>
+        <button
+          type="button"
+          id="btn-toggle-cms-slots"
+          class="text-[10px] uppercase tracking-wider text-ivory-100 hover:text-gold-400 border border-gold-500/45 px-2.5 py-0.5 transition-colors cursor-pointer"
+          aria-pressed="false"
+        >
+          CMS Placeholders
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+2. MAIN NAVIGATION HEADER WITH OFFICIAL CREST & MEGA-MENUS
+  ====================================================================== -->
+  <header id="main-header" class="navy-band sticky top-0 z-40 bg-navy-900 text-white border-b border-gold-500/45 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="flex items-center justify-between h-20 lg:h-24">
+
+        <!-- Official School Crest & Wordmark -->
+        <a href="#home" class="flex items-center gap-3.5 sm:gap-4 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400">
+          <div class="w-12 h-14 sm:w-14 sm:h-16 bg-white border border-gold-500 p-1 flex items-center justify-center shrink-0">
+            <img
+              src="./assets/crest.png"
+              alt="St. Pius Uriri Boys' High School Official Crest — Education Is Light"
+              class="w-full h-full object-contain"
+              onerror="this.onerror=null; this.src='./assets/crest.png';"
+            />
+          </div>
+          <div>
+            <span class="block text-[9px] sm:text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">
+              St. Pius Uriri Boys&rsquo; High School
+            </span>
+            <span class="block font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-white leading-tight">
+              URIRI HIGH SCHOOL
+            </span>
+            <span class="hidden sm:block text-[10px] uppercase tracking-[0.16em] text-silver-300 mt-0.5">
+              Uriri, Migori County &bull; Education Is Light
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation & Multi-Column Mega-Menus -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-5 text-[12px] font-semibold uppercase tracking-nav text-ivory-100 h-full">
+          <a href="#home" class="h-full inline-flex items-center border-b-2 border-gold-500 text-white">
+            HOME
+          </a>
+
+          <!-- MEGA-MENU: ABOUT -->
+          <div class="nav-item-mega h-full flex items-center">
+            <button
+              type="button"
+              class="mega-trigger h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400 uppercase tracking-nav cursor-pointer"
+              aria-expanded="false"
+            >
+              ABOUT
+            </button>
+            <div class="mega-dropdown-panel absolute left-0 right-0 top-full bg-white text-charcoal-900 border-t-2 border-gold-500 border-b border-ivory-300 shadow-xl z-50">
+              <div class="max-w-7xl mx-auto grid grid-cols-12">
+                <div class="col-span-4 bg-navy-900 text-white p-8 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Institution Overview</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-2">About Uriri High School</h3>
+                    <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                      Explore the heritage, educational philosophy, governance, and core values guiding St. Pius Uriri Boys&rsquo; High School in Uriri, Migori County.
+                    </p>
+                  </div>
+                  <div class="pt-6 mt-6 border-t border-gold-500/30">
+                    <a href="#about" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">LEARN MORE</a>
+                  </div>
+                </div>
+                <div class="col-span-8 p-8 grid grid-cols-2 gap-x-8 gap-y-5 bg-white">
+                  <a href="#about" onclick="activateAboutTab('history')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">School History</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Founding heritage and institutional milestones in Uriri.</span>
+                  </a>
+                  <a href="#principal" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Principal&rsquo;s Message</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Official address from the Office of the Principal.</span>
+                  </a>
+                  <a href="#about" onclick="activateAboutTab('vision')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Vision and Mission</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Long-term institutional vision and daily educational mission.</span>
+                  </a>
+                  <a href="#core-values" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Core Values</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Numbered values framework for character and conduct.</span>
+                  </a>
+                  <a href="#about" onclick="activateAboutTab('leadership')" class="group block col-span-2">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">School Leadership</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Board of Management, school administration, and academic leadership.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEGA-MENU: ACADEMICS -->
+          <div class="nav-item-mega h-full flex items-center">
+            <button
+              type="button"
+              class="mega-trigger h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400 uppercase tracking-nav cursor-pointer"
+              aria-expanded="false"
+            >
+              ACADEMICS
+            </button>
+            <div class="mega-dropdown-panel absolute left-0 right-0 top-full bg-white text-charcoal-900 border-t-2 border-gold-500 border-b border-ivory-300 shadow-xl z-50">
+              <div class="max-w-7xl mx-auto grid grid-cols-12">
+                <div class="col-span-4 bg-navy-900 text-white p-8 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Scholarship &amp; Study</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-2">Our Academic Programmes</h3>
+                    <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                      Structured curriculum delivery across academic departments, subjects, teaching methods, and learner support systems.
+                    </p>
+                  </div>
+                  <div class="pt-6 mt-6 border-t border-gold-500/30">
+                    <a href="#academics" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">VIEW OUR PROGRAMMES</a>
+                  </div>
+                </div>
+                <div class="col-span-8 p-8 grid grid-cols-2 gap-x-8 gap-y-5 bg-white">
+                  <a href="#academics" onclick="activateAcadTab('curriculum')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Curriculum</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">National curriculum structure and learning objectives.</span>
+                  </a>
+                  <a href="#academics" onclick="activateAcadTab('departments')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Academic Departments</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Sciences, Mathematics, Languages, Humanities, and Technical faculties.</span>
+                  </a>
+                  <a href="#academics" onclick="activateAcadTab('subjects')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Subjects</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Core and elective subjects offered across forms and cohorts.</span>
+                  </a>
+                  <a href="#academics" onclick="activateAcadTab('teaching')" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Teaching and Learning</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Classroom instruction, practical sessions, and academic support.</span>
+                  </a>
+                  <a href="#academics" onclick="activateAcadTab('performance')" class="group block col-span-2">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Academic Performance</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Assessment standards and verified institutional records.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEGA-MENU: ADMISSIONS -->
+          <div class="nav-item-mega h-full flex items-center">
+            <button
+              type="button"
+              class="mega-trigger h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400 uppercase tracking-nav cursor-pointer"
+              aria-expanded="false"
+            >
+              ADMISSIONS
+            </button>
+            <div class="mega-dropdown-panel absolute left-0 right-0 top-full bg-white text-charcoal-900 border-t-2 border-gold-500 border-b border-ivory-300 shadow-xl z-50">
+              <div class="max-w-7xl mx-auto grid grid-cols-12">
+                <div class="col-span-4 bg-navy-900 text-white p-8 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Student Placement</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-2">Admissions Information</h3>
+                    <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                      Guidance for parents, guardians, and prospective students regarding admission requirements, procedures, documents, and enquiries.
+                    </p>
+                  </div>
+                  <div class="pt-6 mt-6 border-t border-gold-500/30">
+                    <a href="#admissions" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">EXPLORE ADMISSIONS</a>
+                  </div>
+                </div>
+                <div class="col-span-8 p-8 grid grid-cols-2 gap-x-8 gap-y-5 bg-white">
+                  <a href="#admissions" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Admission Requirements</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Eligibility criteria and mandatory student records.</span>
+                  </a>
+                  <a href="#admissions" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Admission Procedure</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Step-by-step verification, reporting, and induction process.</span>
+                  </a>
+                  <a href="#admissions" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Application Information</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Intake schedules, required documents, and reporting dates.</span>
+                  </a>
+                  <a href="#resources" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Fees Information</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Official fee structure guidelines and payment verification.</span>
+                  </a>
+                  <a href="#admissions-enquiry-box" class="group block col-span-2">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Admission Enquiries</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Submit a direct enquiry to the school admissions desk.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEGA-MENU: STUDENT LIFE -->
+          <div class="nav-item-mega h-full flex items-center">
+            <button
+              type="button"
+              class="mega-trigger h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400 uppercase tracking-nav cursor-pointer"
+              aria-expanded="false"
+            >
+              STUDENT LIFE
+            </button>
+            <div class="mega-dropdown-panel absolute left-0 right-0 top-full bg-white text-charcoal-900 border-t-2 border-gold-500 border-b border-ivory-300 shadow-xl z-50">
+              <div class="max-w-7xl mx-auto grid grid-cols-12">
+                <div class="col-span-4 bg-navy-900 text-white p-8 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Campus &amp; Talent</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-2">Student Life &amp; Culture</h3>
+                    <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                      Clubs and societies, sports and games, the school brass band and performing arts, leadership roles, and campus activities.
+                    </p>
+                  </div>
+                  <div class="pt-6 mt-6 border-t border-gold-500/30">
+                    <a href="#student-life" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">EXPLORE STUDENT LIFE</a>
+                  </div>
+                </div>
+                <div class="col-span-8 p-8 grid grid-cols-2 gap-x-8 gap-y-5 bg-white">
+                  <a href="#student-life" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Clubs and Societies</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Student clubs, societies, and collaborative initiatives.</span>
+                  </a>
+                  <a href="#student-life" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Sports and Games</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Outdoor athletics, team games, and physical development.</span>
+                  </a>
+                  <a href="#student-life" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Music and Performing Arts</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">School brass band, cultural performance, and creative arts.</span>
+                  </a>
+                  <a href="#student-life" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Student Leadership</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Responsibility, peer mentorship, and student representation.</span>
+                  </a>
+                  <a href="#facilities" class="group block">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">School Activities</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Campus engagement, outings, and school facilities.</span>
+                  </a>
+                  <a href="#gallery" class="group block">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Photo Gallery</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Categorized photographs of campus life and events.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MEGA-MENU: RESOURCES -->
+          <div class="nav-item-mega h-full flex items-center">
+            <button
+              type="button"
+              class="mega-trigger h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400 uppercase tracking-nav cursor-pointer"
+              aria-expanded="false"
+            >
+              RESOURCES
+            </button>
+            <div class="mega-dropdown-panel absolute left-0 right-0 top-full bg-white text-charcoal-900 border-t-2 border-gold-500 border-b border-ivory-300 shadow-xl z-50">
+              <div class="max-w-7xl mx-auto grid grid-cols-12">
+                <div class="col-span-4 bg-navy-900 text-white p-8 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Documents &amp; Notices</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-2">School Resources</h3>
+                    <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                      Official documents, admission forms, fee guidelines, academic calendars, circulars, and notices for parents and students.
+                    </p>
+                  </div>
+                  <div class="pt-6 mt-6 border-t border-gold-500/30">
+                    <a href="#resources" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">OPEN RESOURCES</a>
+                  </div>
+                </div>
+                <div class="col-span-8 p-8 grid grid-cols-2 gap-x-8 gap-y-5 bg-white">
+                  <a href="#resources" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Downloads</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Official admission packs, forms, and school documents.</span>
+                  </a>
+                  <a href="#resources" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">School Documents</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Student handbooks, fee documents, and policy records.</span>
+                  </a>
+                  <a href="#events" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Academic Calendar</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Upcoming school events, dates, and term schedule.</span>
+                  </a>
+                  <a href="#resources" class="group block border-b border-ivory-200 pb-3">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">Parent Information</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Parent circulars, guidance, and reporting information.</span>
+                  </a>
+                  <a href="#notices" class="group block col-span-2">
+                    <span class="font-serif text-base font-bold text-navy-900 group-hover:text-burgundy-700 block">School Notices</span>
+                    <span class="text-xs text-charcoal-500 mt-0.5 block">Latest official announcements, academic notices, and updates.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#events" class="h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400">
+            NEWS &amp; EVENTS
+          </a>
+
+          <a href="#contact" class="h-full inline-flex items-center border-b-2 border-transparent hover:border-gold-500 hover:text-gold-400">
+            CONTACT
+          </a>
+        </nav>
+
+        <!-- Right CTA & Mobile Expandable Menu Trigger -->
+        <div class="flex items-center gap-3">
+          <a href="#admissions" class="hidden sm:inline-flex btn-burgundy !py-2.5 !px-5 !text-[11px]">
+            ADMISSIONS
+          </a>
+
+          <button
+            type="button"
+            id="btn-open-mobile-drawer"
+            aria-label="Open Mobile Navigation Menu"
+            aria-expanded="false"
+            class="xl:hidden border border-gold-500/65 bg-navy-950 hover:border-gold-400 px-3.5 py-2.5 text-[11px] font-semibold uppercase tracking-editorial text-white cursor-pointer"
+          >
+            MENU
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+3. EXPANDABLE MOBILE NAVIGATION DRAWER
+  ====================================================================== -->
+  <div id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" class="fixed inset-0 z-50 hidden">
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-navy-950/80 backdrop-blur-sm"></div>
+    <div class="navy-band fixed inset-y-0 right-0 w-full max-w-md bg-navy-900 text-white border-l border-gold-500/45 flex flex-col justify-between p-6 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-gold-500/35">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-14 bg-white p-1 border border-gold-500 shrink-0">
+              <img
+                src="./assets/crest.png"
+                alt="St. Pius Uriri Boys' High School Official Crest"
+                class="w-full h-full object-contain"
+                onerror="this.onerror=null; this.src='./assets/crest.png';"
+              />
+            </div>
+            <div>
+              <p class="font-serif text-sm font-bold text-white">URIRI HIGH SCHOOL</p>
+              <p class="text-[10px] uppercase tracking-editorial text-gold-400">Education Is Light</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            id="btn-close-mobile-drawer"
+            class="border border-gold-500/55 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-editorial text-white hover:bg-burgundy-700 cursor-pointer"
+          >
+            CLOSE
+          </button>
+        </div>
+
+        <nav aria-label="Mobile Menu Links" class="mt-4 divide-y divide-white/10">
+          <a href="#home" class="mobile-nav-close block py-3.5 font-serif text-base text-white hover:text-gold-400">Home</a>
+
+          <!-- Expandable Section: About -->
+          <div class="py-1.5">
+            <button type="button" class="mobile-expand-btn w-full py-2 flex items-center justify-between font-serif text-base text-white cursor-pointer" aria-expanded="false">
+              <span>About</span>
+              <span class="expand-indicator text-gold-400 text-sm font-sans">+</span>
+            </button>
+            <div class="mobile-expand-panel hidden pl-4 pb-3 space-y-2 text-sm text-ivory-200">
+              <a href="#about" class="mobile-nav-close block py-1 hover:text-gold-400">School History</a>
+              <a href="#principal" class="mobile-nav-close block py-1 hover:text-gold-400">Principal&rsquo;s Message</a>
+              <a href="#about" class="mobile-nav-close block py-1 hover:text-gold-400">Vision and Mission</a>
+              <a href="#core-values" class="mobile-nav-close block py-1 hover:text-gold-400">Core Values</a>
+              <a href="#about" class="mobile-nav-close block py-1 hover:text-gold-400">School Leadership</a>
+            </div>
+          </div>
+
+          <!-- Expandable Section: Academics -->
+          <div class="py-1.5">
+            <button type="button" class="mobile-expand-btn w-full py-2 flex items-center justify-between font-serif text-base text-white cursor-pointer" aria-expanded="false">
+              <span>Academics</span>
+              <span class="expand-indicator text-gold-400 text-sm font-sans">+</span>
+            </button>
+            <div class="mobile-expand-panel hidden pl-4 pb-3 space-y-2 text-sm text-ivory-200">
+              <a href="#academics" class="mobile-nav-close block py-1 hover:text-gold-400">Curriculum</a>
+              <a href="#academics" class="mobile-nav-close block py-1 hover:text-gold-400">Academic Departments</a>
+              <a href="#academics" class="mobile-nav-close block py-1 hover:text-gold-400">Subjects</a>
+              <a href="#academics" class="mobile-nav-close block py-1 hover:text-gold-400">Teaching and Learning</a>
+              <a href="#academics" class="mobile-nav-close block py-1 hover:text-gold-400">Academic Performance</a>
+            </div>
+          </div>
+
+          <!-- Expandable Section: Admissions -->
+          <div class="py-1.5">
+            <button type="button" class="mobile-expand-btn w-full py-2 flex items-center justify-between font-serif text-base text-white cursor-pointer" aria-expanded="false">
+              <span>Admissions</span>
+              <span class="expand-indicator text-gold-400 text-sm font-sans">+</span>
+            </button>
+            <div class="mobile-expand-panel hidden pl-4 pb-3 space-y-2 text-sm text-ivory-200">
+              <a href="#admissions" class="mobile-nav-close block py-1 hover:text-gold-400">Admission Requirements</a>
+              <a href="#admissions" class="mobile-nav-close block py-1 hover:text-gold-400">Admission Procedure</a>
+              <a href="#admissions" class="mobile-nav-close block py-1 hover:text-gold-400">Application Information</a>
+              <a href="#resources" class="mobile-nav-close block py-1 hover:text-gold-400">Fees Information</a>
+              <a href="#admissions-enquiry-box" class="mobile-nav-close block py-1 hover:text-gold-400">Admission Enquiries</a>
+            </div>
+          </div>
+
+          <!-- Expandable Section: Student Life -->
+          <div class="py-1.5">
+            <button type="button" class="mobile-expand-btn w-full py-2 flex items-center justify-between font-serif text-base text-white cursor-pointer" aria-expanded="false">
+              <span>Student Life</span>
+              <span class="expand-indicator text-gold-400 text-sm font-sans">+</span>
+            </button>
+            <div class="mobile-expand-panel hidden pl-4 pb-3 space-y-2 text-sm text-ivory-200">
+              <a href="#student-life" class="mobile-nav-close block py-1 hover:text-gold-400">Clubs and Societies</a>
+              <a href="#student-life" class="mobile-nav-close block py-1 hover:text-gold-400">Sports and Games</a>
+              <a href="#student-life" class="mobile-nav-close block py-1 hover:text-gold-400">Music and Performing Arts</a>
+              <a href="#student-life" class="mobile-nav-close block py-1 hover:text-gold-400">Student Leadership</a>
+              <a href="#facilities" class="mobile-nav-close block py-1 hover:text-gold-400">School Activities</a>
+              <a href="#gallery" class="mobile-nav-close block py-1 hover:text-gold-400">Photo Gallery</a>
+            </div>
+          </div>
+
+          <!-- Expandable Section: Resources -->
+          <div class="py-1.5">
+            <button type="button" class="mobile-expand-btn w-full py-2 flex items-center justify-between font-serif text-base text-white cursor-pointer" aria-expanded="false">
+              <span>Resources</span>
+              <span class="expand-indicator text-gold-400 text-sm font-sans">+</span>
+            </button>
+            <div class="mobile-expand-panel hidden pl-4 pb-3 space-y-2 text-sm text-ivory-200">
+              <a href="#resources" class="mobile-nav-close block py-1 hover:text-gold-400">Downloads</a>
+              <a href="#resources" class="mobile-nav-close block py-1 hover:text-gold-400">School Documents</a>
+              <a href="#events" class="mobile-nav-close block py-1 hover:text-gold-400">Academic Calendar</a>
+              <a href="#resources" class="mobile-nav-close block py-1 hover:text-gold-400">Parent Information</a>
+              <a href="#notices" class="mobile-nav-close block py-1 hover:text-gold-400">School Notices</a>
+            </div>
+          </div>
+
+          <a href="#events" class="mobile-nav-close block py-3.5 font-serif text-base text-white hover:text-gold-400">News &amp; Events</a>
+          <a href="#alumni" class="mobile-nav-close block py-3.5 font-serif text-base text-white hover:text-gold-400">Alumni</a>
+          <a href="#contact" class="mobile-nav-close block py-3.5 font-serif text-base text-white hover:text-gold-400">Contact</a>
+        </nav>
+      </div>
+
+      <div class="pt-5 mt-6 border-t border-gold-500/35">
+        <a href="#admissions" class="mobile-nav-close btn-burgundy w-full">EXPLORE ADMISSIONS</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+4. HOMEPAGE HERO — 4-SLIDE ROTATING PHOTOGRAPHIC SLIDER
+    ====================================================================== -->
+    <section
+      id="home"
+      aria-label="Uriri High School Featured Highlights"
+      class="navy-band relative bg-navy-950 text-white h-[560px] sm:h-[620px] lg:h-[680px] overflow-hidden border-b-2 border-gold-500"
+    >
+      <!-- SLIDE ONE: Students and School Band with the Yellow School Bus -->
+      <div class="hero-slide is-active absolute inset-0" data-slide-idx="0">
+        <img
+          src="./assets/band%20bus.jpg"
+          alt="Students and school brass band with the yellow school bus at Uriri High School"
+          class="hero-photo w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-950/65 to-navy-950/30"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[1.5px] bg-gold-500"></span>
+              <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400">
+                Uriri, Migori County &bull; Education Is Light
+              </span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-[1.18]">
+              DISCIPLINE. DILIGENCE. EXCELLENCE.
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-ivory-100 leading-relaxed max-w-xl">
+              An environment where knowledge grows, character develops, and ambition finds purpose.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a href="#about" class="btn-burgundy">DISCOVER OUR SCHOOL</a>
+              <a href="#admissions" class="btn-gold-ghost">EXPLORE ADMISSIONS</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE TWO: School Buildings and Campus -->
+      <div class="hero-slide absolute inset-0" data-slide-idx="1">
+        <img
+          src="./assets/campus%20building.jpg"
+          alt="School buildings and campus quadrangle at Uriri High School"
+          class="hero-photo w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-950/65 to-navy-950/30"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[1.5px] bg-gold-500"></span>
+              <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400">
+                Campus &amp; Academic Foundations
+              </span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-[1.18]">
+              BUILDING A STRONG FOUNDATION FOR TOMORROW.
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-ivory-100 leading-relaxed max-w-xl">
+              Discover a school community committed to academic growth, personal development, and responsible leadership.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a href="#about" class="btn-burgundy">ABOUT OUR SCHOOL</a>
+              <a href="#academics" class="btn-gold-ghost">LEARN MORE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE THREE: Students Participating in an Outdoor Activity -->
+      <div class="hero-slide absolute inset-0" data-slide-idx="2">
+        <img
+          src="./assets/outdoor%20activities.jpg"
+          alt="Uriri High School students participating in an outdoor co-curricular activity"
+          class="hero-photo w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-950/65 to-navy-950/30"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[1.5px] bg-gold-500"></span>
+              <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400">
+                Student Engagement &amp; Talent
+              </span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-[1.18]">
+              BEYOND THE CLASSROOM.
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-ivory-100 leading-relaxed max-w-xl">
+              Encouraging talent, developing confidence, and nurturing well-rounded individuals.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a href="#student-life" class="btn-burgundy">EXPLORE STUDENT LIFE</a>
+              <a href="#gallery" class="btn-gold-ghost">VIEW OUR GALLERY</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE FOUR: Yellow School Bus -->
+      <div class="hero-slide absolute inset-0" data-slide-idx="3">
+        <img
+          src="./assets/bus.jpg"
+          alt="St. Pius High School — Uriri official yellow school bus"
+          class="hero-photo w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-950/65 to-navy-950/30"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[1.5px] bg-gold-500"></span>
+              <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400">
+                School Community &amp; Mobility
+              </span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-[1.18]">
+              ONE COMMUNITY. ONE VISION. A BRIGHTER FUTURE.
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-ivory-100 leading-relaxed max-w-xl">
+              Discover the people, opportunities, and experiences that define Uriri High School.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a href="#facilities" class="btn-burgundy">DISCOVER MORE</a>
+              <a href="#contact" class="btn-gold-ghost">CONTACT US</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls & Progress Bar Strip (Clean Text Controls, Zero Arrows) -->
+      <div class="absolute bottom-0 inset-x-0 z-20 bg-navy-950/90 border-t border-gold-500/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-2.5 sm:gap-4" role="tablist" aria-label="Hero Slide Indicators">
+            <button type="button" data-slide-btn="0" class="slide-progress-btn flex items-center gap-2 text-left cursor-pointer">
+              <span class="progress-bar h-1 w-7 sm:w-11 bg-gold-500 transition-all"></span>
+              <span class="hidden md:inline text-[10px] uppercase tracking-wider text-white font-semibold">01. Band &amp; Students</span>
+            </button>
+            <button type="button" data-slide-btn="1" class="slide-progress-btn flex items-center gap-2 text-left cursor-pointer">
+              <span class="progress-bar h-1 w-7 sm:w-11 bg-white/30 transition-all"></span>
+              <span class="hidden md:inline text-[10px] uppercase tracking-wider text-silver-300">02. School Buildings</span>
+            </button>
+            <button type="button" data-slide-btn="2" class="slide-progress-btn flex items-center gap-2 text-left cursor-pointer">
+              <span class="progress-bar h-1 w-7 sm:w-11 bg-white/30 transition-all"></span>
+              <span class="hidden md:inline text-[10px] uppercase tracking-wider text-silver-300">03. Outdoor Activities</span>
+            </button>
+            <button type="button" data-slide-btn="3" class="slide-progress-btn flex items-center gap-2 text-left cursor-pointer">
+              <span class="progress-bar h-1 w-7 sm:w-11 bg-white/30 transition-all"></span>
+              <span class="hidden md:inline text-[10px] uppercase tracking-wider text-silver-300">04. School Bus</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              id="btn-slide-prev"
+              class="border border-gold-500/55 bg-navy-900 hover:bg-burgundy-700 hover:border-burgundy-700 text-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-editorial cursor-pointer"
+            >
+              PREV
+            </button>
+            <button
+              type="button"
+              id="btn-slide-next"
+              class="border border-gold-500/55 bg-navy-900 hover:bg-burgundy-700 hover:border-burgundy-700 text-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-editorial cursor-pointer"
+            >
+              NEXT
+            </button>
+            <button
+              type="button"
+              id="btn-slide-pause"
+              class="border border-gold-500/55 bg-navy-900 hover:bg-navy-800 text-gold-400 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-editorial cursor-pointer"
+            >
+              PAUSE
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+5. SCHOOL STATISTICS SECTION (EDITABLE PLACEHOLDERS — NO INVENTED DATA)
+    ====================================================================== -->
+    <section id="statistics" aria-label="Institutional Pillars" class="navy-band bg-navy-900 text-white border-b border-gold-500/45">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-6 mb-8 border-b border-white/15">
+          <div>
+            <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Institutional Pillars</span>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-white mt-0.5">Foundations of Student Growth</h2>
+          </div>
+          <p class="text-[11px] text-silver-300">
+            Demonstration overview &bull; Exact figures to be supplied by school administration
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="border-l-2 border-gold-500 pl-5">
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">
+              Academic Rigour
+            </p>
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-white mt-2">
+              Structured Learning
+            </h3>
+            <p class="text-xs text-silver-300 mt-1">
+              Disciplined classroom instruction, subject guidance, and steady academic preparation.
+            </p>
+          </div>
+
+          <div class="border-l-2 border-gold-500 pl-5">
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">
+              Character &amp; Integrity
+            </p>
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-white mt-2">
+              Personal Discipline
+            </h3>
+            <p class="text-xs text-silver-300 mt-1">
+              Respect, accountability, and positive conduct guided by &ldquo;Education Is Light.&rdquo;
+            </p>
+          </div>
+
+          <div class="border-l-2 border-gold-500 pl-5">
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">
+              Student Leadership
+            </p>
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-white mt-2">
+              Shared Responsibility
+            </h3>
+            <p class="text-xs text-silver-300 mt-1">
+              Opportunities for learners to lead with fairness, service, and initiative across campus.
+            </p>
+          </div>
+
+          <div class="border-l-2 border-gold-500 pl-5">
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">
+              Co-Curricular Life
+            </p>
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-white mt-2">
+              Talent &amp; Teamwork
+            </h3>
+            <p class="text-xs text-silver-300 mt-1">
+              Brass band music, outdoor activities, sports, clubs, and community engagement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+6. ABOUT URIRI HIGH SCHOOL (TWO-COLUMN EDITORIAL INTRODUCTION)
+    ====================================================================== -->
+    <section id="about" class="py-20 lg:py-28 bg-white border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center reveal-section">
+
+          <!-- Left 6 Cols: Authentic School Buildings Photo + Official Crest -->
+          <div class="lg:col-span-6 relative">
+            <div class="editorial-frame border border-ivory-300 bg-ivory-100 p-3">
+              <div class="overflow-hidden">
+                <img
+                  src="./assets/campus%20building.jpg"
+                  alt="School buildings and campus at Uriri High School"
+                  class="editorial-media w-full h-80 sm:h-[420px] object-cover"
+                />
+              </div>
+              <div class="pt-3 px-1 flex items-center justify-between text-xs text-charcoal-500">
+                <span>Uriri High School Campus Buildings</span>
+                <span class="uppercase tracking-editorial text-[10px] text-burgundy-700 font-semibold">Campus View</span>
+              </div>
+            </div>
+
+            <div class="navy-band hidden sm:flex items-center gap-3.5 bg-navy-900 text-white border border-gold-500 p-4 max-w-xs mt-5 lg:mt-0 lg:absolute lg:-bottom-7 lg:-right-5 shadow-md">
+              <div class="w-12 h-14 bg-white p-1 border border-gold-500 shrink-0">
+                <img
+                  src="./assets/crest.png"
+                  alt="St. Pius Uriri Boys' High School Official Crest"
+                  class="w-full h-full object-contain"
+                  onerror="this.onerror=null; this.src='./assets/crest.png';"
+                />
+              </div>
+              <div>
+                <p class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Official Crest</p>
+                <p class="font-serif text-sm font-bold text-white">St. Pius Uriri Boys&rsquo; High School</p>
+                <p class="text-[11px] text-silver-300">&ldquo;Education Is Light&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 6 Cols: Institutional Identity, Philosophy & Interactive Tabs -->
+          <div class="lg:col-span-6">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+              About Uriri High School
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+              A Respected Secondary Institution in Uriri, Migori County
+            </h2>
+            <p class="mt-5 text-base text-charcoal-600 leading-relaxed">
+              Located in Uriri, Migori County, Kenya, St. Pius Uriri Boys&rsquo; High School (Uriri High School) is dedicated to cultivating disciplined minds, sound character, and a lifelong commitment to learning under the school motto <strong class="text-navy-900">&ldquo;Education Is Light.&rdquo;</strong>
+            </p>
+            <p class="mt-3.5 text-sm sm:text-base text-charcoal-600 leading-relaxed" data-editable-slot>
+              Our educational philosophy balances structured academic study, respect for school rules and traditions, participation in sports and arts, and guidance for responsible citizenship. Demonstration profile prepared for institutional review and school confirmation.
+            </p>
+
+            <!-- Interactive Institutional Sub-Tabs -->
+            <div class="mt-8 border border-ivory-300 bg-ivory-100">
+              <div role="tablist" aria-label="About Sections" class="grid grid-cols-2 sm:grid-cols-4 border-b border-ivory-300 bg-white">
+                <button type="button" data-about-key="history" class="about-pill-btn active py-3 px-2.5 text-[11px] font-semibold uppercase tracking-wider bg-navy-900 text-white cursor-pointer">
+                  History
+                </button>
+                <button type="button" data-about-key="vision" class="about-pill-btn py-3 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-navy-900 hover:bg-ivory-100 cursor-pointer">
+                  Vision
+                </button>
+                <button type="button" data-about-key="mission" class="about-pill-btn py-3 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-navy-900 hover:bg-ivory-100 cursor-pointer">
+                  Mission
+                </button>
+                <button type="button" data-about-key="leadership" class="about-pill-btn py-3 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-navy-900 hover:bg-ivory-100 cursor-pointer">
+                  Leadership
+                </button>
+              </div>
+              <div id="about-detail-box" class="p-6 text-sm text-charcoal-700 leading-relaxed" data-editable-slot></div>
+            </div>
+
+            <div class="mt-7 flex flex-wrap items-center gap-5">
+              <a href="#academics" class="btn-navy">LEARN MORE</a>
+              <a href="#core-values" class="text-action-link">OUR CORE VALUES</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+7. PRINCIPAL'S MESSAGE (ASYMMETRICAL EDITORIAL SPREAD)
+    ====================================================================== -->
+    <section id="principal" class="py-20 lg:py-24 bg-ivory-100 border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center reveal-section">
+
+          <!-- Left 4 Cols: Principal Portrait Placeholder -->
+          <div class="lg:col-span-4">
+            <div class="bg-white border border-gold-500 p-3">
+              <div class="aspect-[4/5] bg-navy-900 text-white overflow-hidden border border-navy-800">
+                <img
+                  src="./assets/principal%20Odhiambo.jpeg"
+                  alt="The Principal — Uriri High School"
+                  class="editorial-media w-full h-full object-cover object-top"
+                />
+              </div>
+              <div class="pt-3 px-1 flex items-center justify-between text-xs text-charcoal-500">
+                <span>The Principal</span>
+                <span class="uppercase tracking-editorial text-[10px] text-burgundy-700 font-semibold">Principal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 8 Cols: Welcome Message & Read Full Message -->
+          <div class="lg:col-span-8">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-2">
+              Office of the Principal
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900">
+              Principal&rsquo;s Message
+            </h2>
+
+            <blockquote class="mt-6 border-l-2 border-burgundy-700 pl-6 font-serif italic text-lg sm:text-xl text-navy-900 leading-relaxed" data-editable-slot>
+              &ldquo;Welcome to Uriri High School. Guided by our motto, Education Is Light, we strive to nurture disciplined learners, sound character, and steady academic growth.&rdquo;
+            </blockquote>
+
+            <div class="mt-5 space-y-4 text-sm sm:text-base text-charcoal-600 leading-relaxed" data-editable-slot>
+              <p>
+                At St. Pius Uriri Boys&rsquo; High School (Uriri High School) in Uriri, Migori County, our administration, teachers, support staff, parents, and students work together to uphold respect, diligence, and responsibility across school life.
+              </p>
+              <p class="text-xs text-charcoal-500 bg-white border border-ivory-300 px-4 py-2.5">
+                <strong>Editorial Note:</strong> The Principal&rsquo;s name, portrait photo, and full official message are editable placeholders ready for school-approved text.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-ivory-300 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p class="font-serif text-base font-bold text-navy-900">The Principal</p>
+                <p class="text-xs uppercase tracking-editorial text-burgundy-700 font-semibold">
+                  Principal &bull; Uriri High School
+                </p>
+              </div>
+              <button type="button" onclick="openPrincipalModal()" class="btn-burgundy">
+                READ FULL MESSAGE
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+8. OUR ACADEMIC PROGRAMMES
+    ====================================================================== -->
+    <section id="academics" class="py-20 lg:py-28 bg-white border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-section">
+          <div class="max-w-3xl">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+              Scholarship &amp; Learning
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+              Our Academic Programmes
+            </h2>
+            <p class="mt-4 text-base text-charcoal-600 leading-relaxed">
+              Structured around curriculum standards, departmental guidance, subject pathways, teaching methods, learning environment, academic support, and verified performance records.
+            </p>
+          </div>
+          <a href="#admissions" class="btn-bordered-navy shrink-0">EXPLORE ADMISSIONS</a>
+        </div>
+
+        <div class="mt-10 reveal-section">
+          <div role="tablist" aria-label="Academic Programme Areas" class="flex flex-wrap border border-navy-900/20 bg-ivory-100">
+            <button type="button" data-acad-key="curriculum" class="acad-pill-btn active px-4 py-3 text-xs font-semibold uppercase tracking-wider bg-navy-900 text-white border-r border-navy-900/15 cursor-pointer">
+              Curriculum
+            </button>
+            <button type="button" data-acad-key="departments" class="acad-pill-btn px-4 py-3 text-xs font-semibold uppercase tracking-wider text-navy-900 hover:bg-white border-r border-navy-900/15 cursor-pointer">
+              Departments
+            </button>
+            <button type="button" data-acad-key="subjects" class="acad-pill-btn px-4 py-3 text-xs font-semibold uppercase tracking-wider text-navy-900 hover:bg-white border-r border-navy-900/15 cursor-pointer">
+              Subjects
+            </button>
+            <button type="button" data-acad-key="teaching" class="acad-pill-btn px-4 py-3 text-xs font-semibold uppercase tracking-wider text-navy-900 hover:bg-white border-r border-navy-900/15 cursor-pointer">
+              Teaching &amp; Support
+            </button>
+            <button type="button" data-acad-key="performance" class="acad-pill-btn px-4 py-3 text-xs font-semibold uppercase tracking-wider text-navy-900 hover:bg-white cursor-pointer">
+              Academic Performance
+            </button>
+          </div>
+
+          <div id="acad-detail-box" class="border-x border-b border-navy-900/20 bg-white p-6 sm:p-10" data-editable-slot></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+9. CORE VALUES (NUMBERED 01 — 06, EDITABLE FOR APPROVAL)
+    ====================================================================== -->
+    <section id="core-values" class="navy-band py-20 lg:py-28 bg-navy-900 text-white border-b border-gold-500/45">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-section">
+          <div class="max-w-2xl">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400 block mb-3">
+              Institutional Values
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+              Core Values
+            </h2>
+          </div>
+          <p class="text-xs text-silver-300 max-w-md border-l border-gold-500/50 pl-4" data-editable-slot>
+            Draft value pillars editable for official school approval by Uriri High School leadership.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal-section">
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">01</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">01 &mdash; Excellence</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Pursuing high standards in scholarship, preparation, and effort across all school endeavours.
+            </p>
+          </div>
+
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">02</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">02 &mdash; Discipline</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Cultivating self-restraint, punctuality, order, and respect for institutional standards.
+            </p>
+          </div>
+
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">03</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">03 &mdash; Integrity</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Upholding honesty, moral uprightness, fairness, and accountability in word and deed.
+            </p>
+          </div>
+
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">04</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">04 &mdash; Responsibility</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Taking ownership of personal conduct, studies, school property, and service to others.
+            </p>
+          </div>
+
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">05</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">05 &mdash; Leadership</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Developing principled, thoughtful leaders who serve their peers and community with care.
+            </p>
+          </div>
+
+          <div class="border border-gold-500/35 bg-navy-950/75 p-7 hover:border-gold-500 transition-colors">
+            <span class="font-serif text-2xl font-bold text-gold-400">06</span>
+            <h3 class="font-serif text-xl font-bold text-white mt-3">06 &mdash; Commitment</h3>
+            <p class="mt-2.5 text-sm text-ivory-200/85 leading-relaxed" data-editable-slot>
+              Sustaining perseverance, teamwork, and dedication through every stage of school life.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+10. STUDENT LIFE (6 EXPERIENCES USING AUTHENTIC PHOTOGRAPHS)
+    ====================================================================== -->
+    <section id="student-life" class="py-20 lg:py-28 bg-ivory-100 border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl reveal-section">
+          <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+            Student Life &amp; Development
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+            Student Experience at Uriri High School
+          </h2>
+          <p class="mt-4 text-base text-charcoal-600 leading-relaxed">
+            Six dimensions of student growth combining classroom learning, mentorship, clubs, sports, music, and leadership.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-12 gap-8 reveal-section">
+          <!-- 01 — Academic Development -->
+          <div class="md:col-span-7 bg-white border border-ivory-300 editorial-frame overflow-hidden flex flex-col justify-between">
+            <div class="overflow-hidden">
+              <img src="./assets/campus%20building.jpg" alt="Academic buildings and campus environment at Uriri High School" class="editorial-media w-full h-64 sm:h-72 object-cover" />
+            </div>
+            <div class="p-6 sm:p-8">
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">01 &mdash; Academic Development</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mt-1">Structured Study &amp; Intellectual Growth</h3>
+              <p class="mt-2.5 text-sm text-charcoal-600 leading-relaxed">
+                Disciplined study routines, subject guidance, and regular assessment support steady academic progress.
+              </p>
+            </div>
+          </div>
+
+          <!-- 02 — Teachers and Mentorship -->
+          <div class="navy-band md:col-span-5 bg-navy-900 text-white border border-navy-800 p-7 sm:p-9 flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">02 &mdash; Teachers and Mentorship</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-2">Guidance &amp; Personal Support</h3>
+              <p class="mt-3 text-sm text-ivory-200 leading-relaxed">
+                Teachers and mentors guide students in academic planning, study habits, personal conduct, and readiness for future pathways.
+              </p>
+            </div>
+            <div class="mt-8 pt-5 border-t border-gold-500/35">
+              <span class="text-xs text-gold-400 font-serif italic">&ldquo;Education Is Light&rdquo;</span>
+            </div>
+          </div>
+
+          <!-- 03 — Clubs and Societies -->
+          <div class="md:col-span-4 bg-white border border-ivory-300 p-7 flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">03 &mdash; Clubs and Societies</span>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mt-2">Student Clubs &amp; Societies</h3>
+              <p class="mt-2.5 text-sm text-charcoal-600 leading-relaxed" data-editable-slot>
+                Students engage in clubs and societies that foster teamwork, public speaking, enquiry, and community spirit.
+              </p>
+            </div>
+          </div>
+
+          <!-- 04 — Sports and Talent Development -->
+          <div class="md:col-span-8 bg-white border border-ivory-300 editorial-frame overflow-hidden grid grid-cols-1 sm:grid-cols-12">
+            <div class="sm:col-span-6 overflow-hidden">
+              <img src="./assets/outdoor%20activities.jpg" alt="Students participating in an outdoor activity at Uriri High School" class="editorial-media w-full h-64 sm:h-full object-cover" />
+            </div>
+            <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-center">
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">04 &mdash; Sports and Talent Development</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mt-2">Sports, Games &amp; Student Engagement</h3>
+              <p class="mt-2.5 text-sm text-charcoal-600 leading-relaxed">
+                Outdoor activities, sports, and creative expression help students build stamina, confidence, and cooperation.
+              </p>
+            </div>
+          </div>
+
+          <!-- 05 — School Culture and Community -->
+          <div class="md:col-span-7 bg-white border border-ivory-300 editorial-frame overflow-hidden grid grid-cols-1 sm:grid-cols-12">
+            <div class="sm:col-span-6 overflow-hidden">
+              <img src="./assets/band%20bus.jpg" alt="Students and school brass band with the school bus at Uriri High School" class="editorial-media w-full h-64 sm:h-full object-cover" />
+            </div>
+            <div class="sm:col-span-6 p-6 sm:p-8 flex flex-col justify-center">
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">05 &mdash; School Culture and Community</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mt-2">School Band, Music &amp; Shared Identity</h3>
+              <p class="mt-2.5 text-sm text-charcoal-600 leading-relaxed">
+                Our school brass band, uniforms, and communal events unite students around shared pride and institutional tradition.
+              </p>
+            </div>
+          </div>
+
+          <!-- 06 — Leadership Opportunities -->
+          <div class="md:col-span-5 bg-white border border-ivory-300 p-7 flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">06 &mdash; Leadership Opportunities</span>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mt-2">Student Responsibility &amp; Leadership</h3>
+              <p class="mt-2.5 text-sm text-charcoal-600 leading-relaxed">
+                Students practice leadership and accountability through student roles, group coordination, and active school participation.
+              </p>
+            </div>
+            <div class="mt-6">
+              <a href="#gallery" class="text-action-link">VIEW OUR GALLERY</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+11. SCHOOL FACILITIES (VERIFIED PHOTOS + EDITABLE PLACEHOLDER SLOTS)
+    ====================================================================== -->
+    <section id="facilities" class="py-20 lg:py-28 bg-white border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-section">
+          <div class="max-w-2xl">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+              Campus &amp; Infrastructure
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+              School Facilities
+            </h2>
+          </div>
+          <p class="text-xs text-charcoal-500 max-w-md">
+            Photographs show verified school buildings and transport; unconfirmed facility details remain in editable placeholders.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal-section">
+          <!-- School Campus & Buildings -->
+          <div class="bg-ivory-100 border border-ivory-300 editorial-frame overflow-hidden">
+            <div class="overflow-hidden border-b border-ivory-300">
+              <img src="./assets/campus%20building.jpg" alt="School campus buildings at Uriri High School" class="editorial-media w-full h-56 object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">School Campus &amp; Classrooms</span>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Campus Buildings</h3>
+              <p class="mt-2 text-sm text-charcoal-600 leading-relaxed">
+                Multi-storey classroom buildings and open campus grounds supporting daily instruction and student movement.
+              </p>
+            </div>
+          </div>
+
+          <!-- School Transport -->
+          <div class="bg-ivory-100 border border-ivory-300 editorial-frame overflow-hidden">
+            <div class="overflow-hidden border-b border-ivory-300">
+              <img src="./assets/bus.jpg" alt="St. Pius High School — Uriri yellow school bus" class="editorial-media w-full h-56 object-cover" />
+            </div>
+            <div class="p-6">
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">School Transport</span>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Official School Bus</h3>
+              <p class="mt-2 text-sm text-charcoal-600 leading-relaxed">
+                St. Pius High School &mdash; Uriri bus supporting student travel for school events, outings, and activities.
+              </p>
+            </div>
+          </div>
+
+          <!-- Laboratories & Student Support (Editable Placeholder) -->
+          <div class="bg-ivory-100 border border-ivory-300 p-6 flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Laboratories &amp; Support</span>
+              <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Practical &amp; Student Facilities</h3>
+              <p class="mt-2 text-sm text-charcoal-600 leading-relaxed" data-editable-slot>
+                Learning spaces and campus grounds support structured instruction, group study, and student welfare across the school environment (demonstration overview pending official facility inventory).
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+12. UPCOMING EVENTS & SCHOOL NOTICES (CMS-READY)
+    ====================================================================== -->
+    <section id="events" class="py-20 lg:py-28 bg-ivory-100 border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 reveal-section">
+          <!-- Upcoming Events -->
+          <div class="lg:col-span-6">
+            <div class="flex flex-wrap items-end justify-between border-b border-navy-900/20 pb-4 mb-6 gap-3">
+              <div>
+                <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">School Calendar</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Upcoming Events</h2>
+              </div>
+              <div class="flex items-center gap-4">
+                <button type="button" id="btn-toggle-add-event" class="text-action-link">ADD EVENT</button>
+                <button type="button" id="btn-view-all-events" class="text-action-link">VIEW ALL EVENTS</button>
+              </div>
+            </div>
+
+            <!-- CMS Add Event Form (Hidden by default) -->
+            <form id="cms-add-event-form" class="hidden bg-white border border-gold-500 p-5 mb-5 space-y-3" novalidate>
+              <p class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">CMS Event Entry (Session Preview)</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input type="text" id="ev-date-input" placeholder="Date (e.g., Term 1 • Date TBA)" class="bg-ivory-50 border border-ivory-300 px-3 py-2 text-xs" />
+                <input type="text" id="ev-cat-input" placeholder="Category (e.g., Academic, Parents)" class="bg-ivory-50 border border-ivory-300 px-3 py-2 text-xs" />
+              </div>
+              <input type="text" id="ev-title-input" placeholder="Event Title" class="w-full bg-ivory-50 border border-ivory-300 px-3 py-2 text-xs" />
+              <textarea id="ev-desc-input" rows="2" placeholder="Event Description" class="w-full bg-ivory-50 border border-ivory-300 px-3 py-2 text-xs"></textarea>
+              <div id="ev-add-feedback" class="hidden text-xs text-burgundy-700 font-semibold"></div>
+              <button type="submit" class="btn-navy !py-2 !px-4 !text-[10px]">SAVE EVENT</button>
+            </form>
+
+            <div id="events-container" class="space-y-4"></div>
+          </div>
+
+          <!-- School Notices and Announcements -->
+          <div id="notices" class="lg:col-span-6">
+            <div class="flex flex-wrap items-end justify-between border-b border-navy-900/20 pb-4 mb-6 gap-3">
+              <div>
+                <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Official Bulletins</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900 mt-1">School Notices</h2>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter School Notices">
+                <button type="button" data-notice-filter="All" class="notice-filter-btn active px-3 py-1 text-[10px] uppercase tracking-wider font-semibold bg-burgundy-700 text-white cursor-pointer">All</button>
+                <button type="button" data-notice-filter="Academic" class="notice-filter-btn px-3 py-1 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Academic</button>
+                <button type="button" data-notice-filter="Parents" class="notice-filter-btn px-3 py-1 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Parents</button>
+                <button type="button" data-notice-filter="School Updates" class="notice-filter-btn px-3 py-1 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Updates</button>
+              </div>
+            </div>
+
+            <div id="notices-container" class="space-y-4"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+13. SCHOOL RESOURCES AND DOWNLOADS (HONEST DOCUMENT STATUS)
+    ====================================================================== -->
+    <section id="resources" class="py-20 lg:py-28 bg-white border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-section">
+          <div class="max-w-2xl">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+              Documents &amp; Forms
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+              Resources &amp; Downloads
+            </h2>
+          </div>
+          <p class="text-xs text-charcoal-500 max-w-md">
+            Only verified school documents supplied by Uriri High School are linked for download; pending items are clearly marked.
+          </p>
+        </div>
+
+        <div id="resources-container" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal-section"></div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+14. SCHOOL GALLERY WITH CATEGORY FILTER & LIGHTBOX
+    ====================================================================== -->
+    <section id="gallery" class="py-20 lg:py-28 bg-ivory-100 border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal-section">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+              Visual Archive
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+              School Gallery
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Gallery Categories">
+            <button type="button" data-gal-filter="All" class="gal-btn active px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-burgundy-700 text-white cursor-pointer">All</button>
+            <button type="button" data-gal-filter="School Campus" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">School Campus</button>
+            <button type="button" data-gal-filter="Students" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Students</button>
+            <button type="button" data-gal-filter="School Activities" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">School Activities</button>
+            <button type="button" data-gal-filter="Sports" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Sports</button>
+            <button type="button" data-gal-filter="Music and Performing Arts" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">Music &amp; Arts</button>
+            <button type="button" data-gal-filter="School Events" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">School Events</button>
+            <button type="button" data-gal-filter="School Transport" class="gal-btn px-3.5 py-2 text-[10px] uppercase tracking-wider font-semibold bg-white text-navy-900 border border-ivory-300 cursor-pointer">School Transport</button>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="mt-12 grid grid-cols-1 md:grid-cols-12 gap-6 reveal-section"></div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+15. TESTIMONIALS (VERIFIED APPROVAL SLOTS — ZERO FABRICATED QUOTES)
+    ====================================================================== -->
+    <section id="testimonials" class="py-20 lg:py-24 bg-white border-b border-ivory-300">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-section">
+        <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+          Community Voices
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+          Testimonials
+        </h2>
+        <p class="mt-3 text-xs sm:text-sm text-charcoal-500 max-w-2xl mx-auto">
+          Quotes are published only after verification and administrative approval from Uriri High School.
+        </p>
+
+        <div class="mt-8 inline-flex flex-wrap justify-center border border-ivory-300 bg-ivory-100 p-1">
+          <button type="button" data-test-group="Students" class="test-group-btn active px-4 py-2 text-xs font-semibold uppercase tracking-wider bg-navy-900 text-white cursor-pointer">Students</button>
+          <button type="button" data-test-group="Parents" class="test-group-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider text-navy-900 cursor-pointer">Parents</button>
+          <button type="button" data-test-group="Teachers" class="test-group-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider text-navy-900 cursor-pointer">Teachers</button>
+          <button type="button" data-test-group="Alumni" class="test-group-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider text-navy-900 cursor-pointer">Alumni</button>
+        </div>
+
+        <div id="testimonial-box" class="mt-8 bg-ivory-100 border border-gold-500/60 p-8 sm:p-12" data-editable-slot></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+16. ALUMNI SECTION (EDITABLE COMMUNITY & REGISTRATION FORM)
+    ====================================================================== -->
+    <section id="alumni" class="navy-band py-20 lg:py-28 bg-navy-900 text-white border-b border-gold-500/45">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal-section">
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-[11px] font-semibold uppercase tracking-editorial text-gold-400 block">
+              Past Students &amp; Mentorship
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+              Uriri High School Alumni
+            </h2>
+            <p class="text-sm sm:text-base text-ivory-200 leading-relaxed">
+              Connecting former students of Uriri High School for stories, mentorship opportunities, alumni events, and ongoing engagement with the school community.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="border border-gold-500/35 bg-navy-950/75 p-5">
+                <h3 class="font-serif text-base font-bold text-gold-400">Alumni Stories &amp; Achievements</h3>
+                <p class="mt-2 text-xs text-ivory-200 leading-relaxed" data-editable-slot>
+                  Demonstration overview highlighting past students contributing to their professions and communities (verified alumni stories pending school confirmation).
+                </p>
+              </div>
+              <div class="border border-gold-500/35 bg-navy-950/75 p-5">
+                <h3 class="font-serif text-base font-bold text-gold-400">Mentorship &amp; Events</h3>
+                <p class="mt-2 text-xs text-ivory-200 leading-relaxed" data-editable-slot>
+                  Demonstration overview for student mentorship, career guidance, and alumni gatherings coordinated with school administration.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-white text-charcoal-900 border-2 border-gold-500 p-7 sm:p-9">
+            <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Alumni Registry</span>
+            <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1">Alumni Registration</h3>
+            <p class="text-xs sm:text-sm text-charcoal-600 mt-1.5">
+              Register your details to stay informed about alumni activities and mentorship opportunities.
+            </p>
+
+            <form id="alumni-reg-form" class="mt-5 space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="alumni-fullname" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Full Name *</label>
+                  <input type="text" id="alumni-fullname" required placeholder="Full Name" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label for="alumni-cohort" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Year / Cohort *</label>
+                  <input type="text" id="alumni-cohort" required placeholder="e.g., Class of 2016" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="alumni-email-input" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Email Address *</label>
+                  <input type="email" id="alumni-email-input" required placeholder="name@example.com" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label for="alumni-phone-input" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Telephone *</label>
+                  <input type="tel" id="alumni-phone-input" required placeholder="+254 7XX XXX XXX" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+              <div id="alumni-form-msg" class="hidden p-3 border text-xs sm:text-sm"></div>
+              <button type="submit" class="btn-burgundy w-full">REGISTER ALUMNUS</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+17. ADMISSIONS SECTION (REQUIREMENTS, PROCEDURE, FAQS & ENQUIRY FORM)
+    ====================================================================== -->
+    <section id="admissions" class="py-20 lg:py-28 bg-ivory-100 border-b border-ivory-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl reveal-section">
+          <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+            Admissions &amp; Enrolment
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+            Admissions at Uriri High School
+          </h2>
+          <p class="mt-4 text-base text-charcoal-600 leading-relaxed">
+            Information on admission requirements, procedure, required documents, fee structure guidance, important dates, frequently asked questions, and admissions enquiries.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start reveal-section">
+          <!-- Left 6 Cols: Requirements, Procedure, Documents & FAQs -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="bg-white border border-ivory-300 p-6 sm:p-7">
+              <h3 class="font-serif text-xl font-bold text-navy-900 border-b border-ivory-300 pb-3">Admission Requirements &amp; Procedure</h3>
+              <p class="mt-3.5 text-sm text-charcoal-600 leading-relaxed">
+                Prospective learners and guardians follow official placement and verification steps coordinated by the school administration:
+              </p>
+              <ul class="mt-3 space-y-2 text-sm text-charcoal-700">
+                <li>&bull; <strong>Required Documents:</strong> Official admission/placement letter, birth certificate copy, academic records, and completed medical form (editable checklist).</li>
+                <li>&bull; <strong>Fees Information:</strong> <span data-editable-slot>[Official fee guidelines to be confirmed by the school bursar and published in Resources.]</span></li>
+                <li>&bull; <strong>Important Dates:</strong> <span data-editable-slot>[Term reporting and admission dates follow official calendar announcements.]</span></li>
+              </ul>
+            </div>
+
+            <div class="bg-white border border-ivory-300 p-6 sm:p-7">
+              <h3 class="font-serif text-xl font-bold text-navy-900 border-b border-ivory-300 pb-3">Frequently Asked Questions</h3>
+              <div class="mt-4 space-y-4 text-sm text-charcoal-700">
+                <div>
+                  <p class="font-semibold text-navy-900">Where is Uriri High School located?</p>
+                  <p class="text-charcoal-600 mt-0.5">Uriri, Migori County, Kenya.</p>
+                </div>
+                <div>
+                  <p class="font-semibold text-navy-900">How can parents verify admission and fee details?</p>
+                  <p class="text-charcoal-600 mt-0.5">Contact the school registry directly using the official contact channels or submit an admissions enquiry.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 6 Cols: Validated Admissions Enquiry Form -->
+          <div id="admissions-enquiry-box" class="lg:col-span-6 bg-white border border-ivory-300 p-7 sm:p-9">
+            <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Admissions Desk</span>
+            <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1">Admission Enquiries</h3>
+            <p class="text-xs sm:text-sm text-charcoal-600 mt-1.5">
+              Send an enquiry regarding admissions, required documents, or reporting procedures.
+            </p>
+
+            <form id="admissions-form" class="mt-5 space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="adm-student-name" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Student Name *</label>
+                  <input type="text" id="adm-student-name" required placeholder="Student Full Name" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label for="adm-guardian-name" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Parent / Guardian Name *</label>
+                  <input type="text" id="adm-guardian-name" required placeholder="Parent or Guardian Name" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="adm-phone" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Telephone *</label>
+                  <input type="tel" id="adm-phone" required placeholder="+254 7XX XXX XXX" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label for="adm-email" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Email Address</label>
+                  <input type="email" id="adm-email" placeholder="name@example.com" class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="adm-notes" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Enquiry Details *</label>
+                <textarea id="adm-notes" rows="3" required placeholder="Enter your admission enquiry..." class="w-full bg-ivory-50 border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm"></textarea>
+              </div>
+
+              <div id="adm-form-msg" class="hidden p-3 border text-xs sm:text-sm"></div>
+
+              <button type="submit" class="btn-burgundy w-full">SUBMIT ADMISSION ENQUIRY</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+18. CONTACT SECTION (PLACEHOLDERS, MAP AREA & VALIDATED FORM)
+    ====================================================================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl reveal-section">
+          <span class="text-[11px] font-semibold uppercase tracking-editorial text-burgundy-700 block mb-3">
+            Contact &amp; Location
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+            Contact Uriri High School
+          </h2>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 reveal-section">
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-ivory-100 border border-ivory-300 p-7 space-y-4">
+              <div>
+                <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Official Address</span>
+                <p class="font-serif text-lg font-bold text-navy-900 mt-1">Uriri, Migori County, Kenya</p>
+                <p class="text-xs text-charcoal-500 mt-1" data-editable-slot>P.O. Box 123, Uriri, Migori County, Kenya (Demo Address)</p>
+              </div>
+              <div class="border-t border-ivory-300 pt-4">
+                <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Telephone &amp; Email</span>
+                <p class="text-sm text-navy-900 font-semibold mt-1" data-editable-slot>Tel: [+254 (0) 700 000 000 (Demo Contact)]</p>
+                <p class="text-sm text-navy-900 font-semibold mt-0.5" data-editable-slot>Email: [info@uririhighschool.ac.ke (Demo Email)]</p>
+              </div>
+              <div class="border-t border-ivory-300 pt-4">
+                <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Office Hours &amp; Social</span>
+                <p class="text-sm text-charcoal-700 mt-1" data-editable-slot>Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM (Demo Schedule)</p>
+                <p class="text-xs text-charcoal-500 mt-1" data-editable-slot>Official Channels: Facebook &amp; X (Demo Links)</p>
+              </div>
+            </div>
+
+            <div class="border border-ivory-300 bg-ivory-100 p-2">
+              <iframe
+                title="Location map for Uriri, Migori County, Kenya"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=34.4750%2C-0.9850%2C34.5450%2C-0.9250&amp;layer=mapnik&amp;marker=-0.9573%2C34.5082"
+                class="w-full h-56 border-0"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-ivory-100 border border-ivory-300 p-7 sm:p-9">
+            <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Direct Enquiry</span>
+            <h3 class="font-serif text-2xl font-bold text-navy-900 mt-1">Contact Enquiry Form</h3>
+
+            <form id="contact-enquiry-form" class="mt-5 space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="ct-name" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Full Name *</label>
+                  <input type="text" id="ct-name" required placeholder="Your Name" class="w-full bg-white border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label for="ct-email" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Email Address *</label>
+                  <input type="email" id="ct-email" required placeholder="name@example.com" class="w-full bg-white border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="ct-subject" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Subject *</label>
+                <input type="text" id="ct-subject" required placeholder="Subject" class="w-full bg-white border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm" />
+              </div>
+
+              <div>
+                <label for="ct-message" class="block text-[11px] uppercase tracking-wider font-semibold text-navy-900 mb-1">Message *</label>
+                <textarea id="ct-message" rows="4" required placeholder="Write your message..." class="w-full bg-white border border-ivory-300 focus:border-navy-900 focus:outline-none px-3.5 py-2.5 text-sm"></textarea>
+              </div>
+
+              <div id="ct-form-msg" class="hidden p-3 border text-xs sm:text-sm"></div>
+
+              <button type="submit" class="btn-burgundy">CONTACT THE SCHOOL</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+19. FOOTER — MIDNIGHT NAVY (#142B49) MULTI-COLUMN LAYOUT
+  ====================================================================== -->
+  <footer class="navy-band bg-navy-900 text-ivory-200 border-t-2 border-gold-500">
+    <div class="heritage-divider opacity-60" aria-hidden="true"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+
+        <!-- Col 1: Official Crest, School Name & Institutional Statement -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-14 h-16 bg-white p-1 border border-gold-500 shrink-0">
+              <img
+                src="./assets/crest.png"
+                alt="St. Pius Uriri Boys' High School Official Crest"
+                class="w-full h-full object-contain"
+                onerror="this.onerror=null; this.src='./assets/crest.png';"
+              />
+            </div>
+            <div>
+              <p class="font-serif text-lg font-bold text-white">URIRI HIGH SCHOOL</p>
+              <p class="text-[10px] uppercase tracking-editorial text-gold-400">St. Pius Uriri Boys&rsquo; High School</p>
+            </div>
+          </div>
+          <p class="text-sm text-ivory-200/85 leading-relaxed">
+            Serving Uriri, Migori County, Kenya under the motto &ldquo;Education Is Light,&rdquo; dedicated to academic diligence, discipline, integrity, and holistic student development.
+          </p>
+          <div class="flex items-center gap-4 text-xs uppercase tracking-wider text-gold-400">
+            <a href="#contact" class="hover:text-white">Facebook (Demo Link)</a>
+            <span>&bull;</span>
+            <a href="#contact" class="hover:text-white">X (Demo Link)</a>
+          </div>
+        </div>
+
+        <!-- Col 2: About Links -->
+        <div class="lg:col-span-2">
+          <h3 class="text-[11px] uppercase tracking-editorial text-gold-400 font-semibold mb-4">About</h3>
+          <ul class="space-y-2.5 text-sm text-ivory-200/85">
+            <li><a href="#about" class="hover:text-gold-400">School History</a></li>
+            <li><a href="#principal" class="hover:text-gold-400">Principal&rsquo;s Message</a></li>
+            <li><a href="#core-values" class="hover:text-gold-400">Core Values</a></li>
+            <li><a href="#student-life" class="hover:text-gold-400">Student Life</a></li>
+            <li><a href="#alumni" class="hover:text-gold-400">Alumni</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Academics, Admissions & Resources -->
+        <div class="lg:col-span-3">
+          <h3 class="text-[11px] uppercase tracking-editorial text-gold-400 font-semibold mb-4">Academics &amp; Resources</h3>
+          <ul class="space-y-2.5 text-sm text-ivory-200/85">
+            <li><a href="#academics" class="hover:text-gold-400">Academic Programmes</a></li>
+            <li><a href="#facilities" class="hover:text-gold-400">School Facilities</a></li>
+            <li><a href="#admissions" class="hover:text-gold-400">Admissions</a></li>
+            <li><a href="#resources" class="hover:text-gold-400">Resources &amp; Downloads</a></li>
+            <li><a href="#events" class="hover:text-gold-400">News, Events &amp; Notices</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Information -->
+        <div class="lg:col-span-3">
+          <h3 class="text-[11px] uppercase tracking-editorial text-gold-400 font-semibold mb-4">Contact</h3>
+          <ul class="space-y-2.5 text-sm text-ivory-200/85">
+            <li>Uriri, Migori County, Kenya</li>
+            <li data-editable-slot>Tel: +254 (0) 700 000 000 (Demo)</li>
+            <li data-editable-slot>Email: info@uririhighschool.ac.ke (Demo)</li>
+            <li class="pt-2">
+              <a href="#contact" class="btn-burgundy !py-2.5 !px-5 !text-[11px]">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="mt-14 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silver-300">
+        <p>&copy; <span id="copyright-year"></span> Uriri High School (St. Pius Uriri Boys&rsquo; High School). All rights reserved.</p>
+        <div class="flex items-center gap-5">
+          <button type="button" onclick="openGovernanceModal('Privacy Policy')" class="hover:text-gold-400 cursor-pointer">Privacy Policy</button>
+          <span>&bull;</span>
+          <button type="button" onclick="openGovernanceModal('Terms of Use')" class="hover:text-gold-400 cursor-pointer">Terms of Use</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+20. ACCESSIBILITY PANEL (TEXT SIZE, CONTRAST, DARK/LIGHT, MOTION, SPACING)
+  ====================================================================== -->
+  <div class="fixed bottom-5 right-5 z-40">
+    <button
+      type="button"
+      id="btn-a11y-toggle"
+      aria-expanded="false"
+      aria-controls="a11y-drawer"
+      class="navy-band bg-navy-900 text-white border-2 border-gold-500 px-4 py-2.5 text-[11px] font-semibold uppercase tracking-editorial shadow-lg hover:bg-burgundy-700 cursor-pointer"
+    >
+      ACCESSIBILITY
+    </button>
+
+    <div
+      id="a11y-drawer"
+      role="dialog"
+      aria-label="Accessibility Controls"
+      class="hidden absolute bottom-14 right-0 w-72 sm:w-80 bg-white text-charcoal-900 border-2 border-gold-500 shadow-2xl p-5"
+    >
+      <div class="flex items-center justify-between border-b border-ivory-300 pb-3 mb-4">
+        <h3 class="font-serif text-base font-bold text-navy-900">Accessibility</h3>
+        <button type="button" id="btn-a11y-close" class="text-[10px] font-semibold uppercase tracking-wider text-burgundy-700 cursor-pointer">CLOSE</button>
+      </div>
+
+      <div class="space-y-4 text-xs">
+        <div>
+          <span class="block font-semibold uppercase tracking-wider text-navy-900 mb-1.5">Text Size</span>
+          <div class="grid grid-cols-3 gap-1.5">
+            <button type="button" onclick="applyTextScale('normal')" class="border border-ivory-300 py-1.5 font-semibold hover:border-navy-900 cursor-pointer">Standard</button>
+            <button type="button" onclick="applyTextScale('large')" class="border border-ivory-300 py-1.5 font-semibold hover:border-navy-900 cursor-pointer">Large</button>
+            <button type="button" onclick="applyTextScale('xlarge')" class="border border-ivory-300 py-1.5 font-semibold hover:border-navy-900 cursor-pointer">Extra</button>
+          </div>
+        </div>
+
+        <div class="space-y-2.5 pt-2 border-t border-ivory-300">
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="font-semibold text-navy-900">High Contrast Mode</span>
+            <input type="checkbox" id="opt-high-contrast" class="accent-burgundy-700" />
+          </label>
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="font-semibold text-navy-900">Dark Display Mode</span>
+            <input type="checkbox" id="opt-dark-mode" class="accent-burgundy-700" />
+          </label>
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="font-semibold text-navy-900">Reduced Motion</span>
+            <input type="checkbox" id="opt-reduced-motion" class="accent-burgundy-700" />
+          </label>
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="font-semibold text-navy-900">Underline Links</span>
+            <input type="checkbox" id="opt-underline-links" class="accent-burgundy-700" />
+          </label>
+          <label class="flex items-center justify-between cursor-pointer">
+            <span class="font-semibold text-navy-900">Reading-Friendly Spacing</span>
+            <input type="checkbox" id="opt-reading-spacing" class="accent-burgundy-700" />
+          </label>
+        </div>
+
+        <div class="pt-3 border-t border-ivory-300">
+          <button type="button" onclick="resetAccessibilityPrefs()" class="btn-navy w-full !py-2 !text-[10px]">
+            RESET ACCESSIBILITY
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+21. LIGHTBOX & READER MODALS
+  ====================================================================== -->
+  <div id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Photograph Lightbox" class="fixed inset-0 z-50 hidden bg-navy-950/95 flex flex-col justify-between p-4 sm:p-8">
+    <div class="flex items-center justify-between text-white border-b border-gold-500/35 pb-4">
+      <div>
+        <span id="lb-category" class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Category</span>
+        <h3 id="lb-heading" class="font-serif text-xl sm:text-2xl font-bold text-white"></h3>
+      </div>
+      <button type="button" onclick="closeLightbox()" class="border border-gold-500/60 px-4 py-2 text-xs font-semibold uppercase tracking-editorial text-white hover:bg-burgundy-700 cursor-pointer">
+        CLOSE
+      </button>
+    </div>
+
+    <div class="my-auto flex items-center justify-center relative py-4">
+      <button type="button" onclick="stepLightbox(-1)" class="absolute left-0 sm:left-4 z-10 bg-navy-900 border border-gold-500/60 text-white hover:bg-burgundy-700 px-3.5 py-2 text-xs font-semibold uppercase tracking-wider cursor-pointer">
+        PREV
+      </button>
+      <img id="lb-img" src="" alt="" class="max-h-[70vh] max-w-full border border-gold-500/60 object-contain" />
+      <button type="button" onclick="stepLightbox(1)" class="absolute right-0 sm:right-4 z-10 bg-navy-900 border border-gold-500/60 text-white hover:bg-burgundy-700 px-3.5 py-2 text-xs font-semibold uppercase tracking-wider cursor-pointer">
+        NEXT
+      </button>
+    </div>
+
+    <p id="lb-desc" class="text-center text-xs sm:text-sm text-ivory-200 border-t border-gold-500/35 pt-4"></p>
+  </div>
+
+  <div id="detail-modal" role="dialog" aria-modal="true" class="fixed inset-0 z-50 hidden overflow-y-auto bg-navy-950/80 backdrop-blur-sm p-4 sm:p-8">
+    <div class="max-w-2xl mx-auto bg-white text-charcoal-900 border-2 border-gold-500 my-8 overflow-hidden">
+      <div class="navy-band bg-navy-900 text-white px-6 py-4 flex items-center justify-between border-b border-gold-500/40">
+        <span id="dm-tag" class="text-[10px] uppercase tracking-editorial text-gold-400 font-semibold">Record</span>
+        <button type="button" onclick="closeDetailModal()" class="border border-gold-500/55 px-3 py-1 text-[10px] font-semibold uppercase tracking-editorial text-white hover:bg-burgundy-700 cursor-pointer">
+          CLOSE
+        </button>
+      </div>
+      <div class="p-6 sm:p-9">
+        <p id="dm-meta" class="text-xs uppercase tracking-wider text-charcoal-500"></p>
+        <h3 id="dm-title" class="font-serif text-2xl font-bold text-navy-900 mt-1.5 leading-snug"></h3>
+        <div id="dm-body" class="mt-5 space-y-4 text-sm sm:text-base text-charcoal-700 leading-relaxed"></div>
+        <div class="mt-8 pt-5 border-t border-ivory-300 flex justify-end">
+          <button type="button" onclick="closeDetailModal()" class="btn-navy !py-2.5 !px-5">CLOSE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+22. CLIENT SCRIPT — SLIDER, MENUS, CMS PLACEHOLDERS, GALLERY & FORMS
+  ====================================================================== -->
+  <script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
+    // CMS Placeholder Highlight Toggle
+    const cmsBtn = document.getElementById('btn-toggle-cms-slots');
+    cmsBtn.addEventListener('click', () => {
+      const active = document.body.classList.toggle('cms-edit-highlight');
+      cmsBtn.setAttribute('aria-pressed', String(active));
+    });
+
+    // Desktop Mega-Menu Click/Keyboard Support
+    document.querySelectorAll('.nav-item-mega').forEach((item) => {
+      const trigger = item.querySelector('.mega-trigger');
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        const isOpen = item.classList.contains('mega-open');
+        document.querySelectorAll('.nav-item-mega').forEach((other) => {
+          other.classList.remove('mega-open');
+          const t = other.querySelector('.mega-trigger');
+          if (t) t.setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('mega-open');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.nav-item-mega')) {
+        document.querySelectorAll('.nav-item-mega').forEach((item) => {
+          item.classList.remove('mega-open');
+          const t = item.querySelector('.mega-trigger');
+          if (t) t.setAttribute('aria-expanded', 'false');
+        });
+      }
+    });
+
+    // Mobile Expandable Drawer & Accordions
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const openMobileBtn = document.getElementById('btn-open-mobile-drawer');
+    function openMobileDrawer() {
+      mobileDrawer.classList.remove('hidden');
+      openMobileBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileDrawer() {
+      mobileDrawer.classList.add('hidden');
+      openMobileBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+    openMobileBtn.addEventListener('click', openMobileDrawer);
+    document.getElementById('btn-close-mobile-drawer').addEventListener('click', closeMobileDrawer);
+    document.getElementById('mobile-drawer-backdrop').addEventListener('click', closeMobileDrawer);
+    document.querySelectorAll('.mobile-nav-close').forEach((el) => el.addEventListener('click', closeMobileDrawer));
+
+    document.querySelectorAll('.mobile-expand-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const panel = btn.nextElementSibling;
+        const indicator = btn.querySelector('.expand-indicator');
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        panel.classList.toggle('hidden', expanded);
+        indicator.textContent = expanded ? '+' : '−';
+      });
+    });
+
+    // Hero 4-Slide Carousel with Pause/Resume & Progress Indicators
+    const slides = Array.from(document.querySelectorAll('.hero-slide'));
+    const progressBtns = Array.from(document.querySelectorAll('.slide-progress-btn'));
+    const pauseBtn = document.getElementById('btn-slide-pause');
+    let currentSlide = 0;
+    let isPaused = false;
+    let slideInterval = null;
+
+    function goToSlide(idx) {
+      currentSlide = (idx + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('is-active', i === currentSlide));
+      progressBtns.forEach((btn, i) => {
+        const bar = btn.querySelector('.progress-bar');
+        const text = btn.querySelector('span:last-child');
+        if (i === currentSlide) {
+          bar.classList.remove('bg-white/30');
+          bar.classList.add('bg-gold-500');
+          if (text) { text.classList.remove('text-silver-300'); text.classList.add('text-white', 'font-semibold'); }
+        } else {
+          bar.classList.add('bg-white/30');
+          bar.classList.remove('bg-gold-500');
+          if (text) { text.classList.add('text-silver-300'); text.classList.remove('text-white', 'font-semibold'); }
+        }
+      });
+    }
+
+    function startSlider() {
+      clearInterval(slideInterval);
+      if (isPaused || document.body.classList.contains('mode-reduced-motion')) return;
+      slideInterval = setInterval(() => goToSlide(currentSlide + 1), 6500);
+    }
+
+    document.getElementById('btn-slide-prev').addEventListener('click', () => { goToSlide(currentSlide - 1); startSlider(); });
+    document.getElementById('btn-slide-next').addEventListener('click', () => { goToSlide(currentSlide + 1); startSlider(); });
+    progressBtns.forEach((btn) => {
+      btn.addEventListener('click', () => { goToSlide(Number(btn.dataset.slideBtn)); startSlider(); });
+    });
+
+    pauseBtn.addEventListener('click', () => {
+      isPaused = !isPaused;
+      pauseBtn.textContent = isPaused ? 'PLAY' : 'PAUSE';
+      startSlider();
+    });
+
+    const heroEl = document.getElementById('home');
+    heroEl.addEventListener('mouseenter', () => { if (!isPaused) clearInterval(slideInterval); });
+    heroEl.addEventListener('mouseleave', () => { if (!isPaused) startSlider(); });
+    startSlider();
+
+    // About Us Tabs
+    const aboutData = {
+      history: '<strong>School History:</strong> St. Pius Uriri Boys&rsquo; High School (Uriri High School) is situated in Uriri, Migori County, Kenya. <em>[Verified founding year, historical milestones, and institutional background to be added upon official school confirmation.]</em>',
+      vision: '<strong>Vision:</strong> To be a distinguished centre of academic excellence and character formation that nurtures disciplined, responsible leaders.',
+      mission: '<strong>Mission:</strong> To provide quality education and holistic guidance grounded in discipline, diligence, and integrity so every learner can realize their potential.',
+      leadership: '<strong>School Leadership:</strong> Governed by the Board of Management, school administration, and academic leadership in accordance with Kenyan education standards. <em>[Leadership names and roles to be added upon school confirmation.]</em>'
+    };
+
+    const aboutDetailBox = document.getElementById('about-detail-box');
+    function activateAboutTab(key) {
+      document.querySelectorAll('.about-pill-btn').forEach((btn) => {
+        const match = btn.dataset.aboutKey === key;
+        btn.classList.toggle('bg-navy-900', match);
+        btn.classList.toggle('text-white', match);
+        btn.classList.toggle('text-navy-900', !match);
+      });
+      aboutDetailBox.innerHTML = aboutData[key] || aboutData.history;
+    }
+    document.querySelectorAll('.about-pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => activateAboutTab(btn.dataset.aboutKey));
+    });
+    activateAboutTab('history');
+
+    // Academics Tabs
+    const acadData = {
+      curriculum: {
+        heading: 'Curriculum Framework',
+        text: 'Uriri High School delivers secondary education aligned with the national curriculum framework in Kenya, combining foundational knowledge, practical skills, and personal development.'
+      },
+      departments: {
+        heading: 'Academic Departments',
+        text: 'Teaching is organized across core academic departments including Mathematics, Sciences, Languages, Humanities, and Applied/Technical Studies. <em>[Official department list editable upon school confirmation.]</em>'
+      },
+      subjects: {
+        heading: 'Subjects & Pathways',
+        text: 'Students pursue core subjects alongside structured options tailored to their strengths and progression goals. <em>[Confirmed subject offerings to be updated by school academic leadership.]</em>'
+      },
+      teaching: {
+        heading: 'Teaching Methods, Learning Environment & Academic Support',
+        text: 'Our approach emphasizes structured classroom teaching, practical engagement, study discipline, and academic support for learners who need extra guidance.'
+      },
+      performance: {
+        heading: 'Academic Performance & Achievements',
+        text: 'Students are supported to pursue steady academic growth, disciplined examination preparation, and personal achievement (demonstration overview; official examination records to be supplied by the school).'
+      }
+    };
+
+    const acadDetailBox = document.getElementById('acad-detail-box');
+    function activateAcadTab(key) {
+      document.querySelectorAll('.acad-pill-btn').forEach((btn) => {
+        const match = btn.dataset.acadKey === key;
+        btn.classList.toggle('bg-navy-900', match);
+        btn.classList.toggle('text-white', match);
+        btn.classList.toggle('text-navy-900', !match);
+      });
+      const item = acadData[key] || acadData.curriculum;
+      acadDetailBox.innerHTML = `
+        <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900">${item.heading}</h3>
+        <p class="mt-3 text-sm sm:text-base text-charcoal-600 leading-relaxed max-w-4xl">${item.text}</p>
+      `;
+    }
+    document.querySelectorAll('.acad-pill-btn').forEach((btn) => {
+      btn.addEventListener('click', () => activateAcadTab(btn.dataset.acadKey));
+    });
+    activateAcadTab('curriculum');
+
+    // CMS-Ready Upcoming Events
+    const eventsStore = [
+      {
+        date: 'Term Schedule • Demonstration',
+        category: 'Admissions',
+        title: 'Student Reporting & Orientation',
+        desc: 'Official reporting, document verification, and school orientation for students. Exact dates to be confirmed via school calendar.',
+        detail: 'Parents and students should bring required admission documents and observe official reporting instructions issued by Uriri High School.'
+      },
+      {
+        date: 'Term Schedule • Demonstration',
+        category: 'Academic',
+        title: 'Academic Progress Review & Consultation',
+        desc: 'Scheduled review of learner academic progress, assessments, and study guidance.',
+        detail: 'Details and confirmed dates will be published in the official term calendar and parent notices.'
+      },
+      {
+        date: 'Term Schedule • Demonstration',
+        category: 'Co-Curricular',
+        title: 'Music, Band, Sports & School Activities',
+        desc: 'Student participation in school brass band performances, outdoor activities, sports, and clubs.',
+        detail: 'Coordinated through school patrons and activity schedules.'
+      },
+      {
+        date: 'Term Schedule • Demonstration',
+        category: 'Community',
+        title: 'School & Alumni Gathering',
+        desc: 'Community and alumni engagement event. Official date to be confirmed by school administration.',
+        detail: 'Updates will be shared on the school notices and alumni section once finalized.'
+      }
+    ];
+
+    let showAllEventsFlag = false;
+
+    function renderEventsStore() {
+      const container = document.getElementById('events-container');
+      const visibleEvents = showAllEventsFlag ? eventsStore : eventsStore.slice(0, 3);
+      container.innerHTML = visibleEvents.map((ev, i) => `
+        <article class="bg-white border border-ivory-300 p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[10px] uppercase tracking-editorial">
+            <span class="text-burgundy-700 font-semibold">${ev.category}</span>
+            <span class="text-charcoal-500" data-editable-slot>${ev.date}</span>
+          </div>
+          <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900 mt-1">${ev.title}</h3>
+          <p class="text-xs sm:text-sm text-charcoal-600 mt-1.5 leading-relaxed" data-editable-slot>${ev.desc}</p>
+          <button type="button" onclick="openEventModal(${i})" class="text-action-link mt-2.5">READ MORE</button>
+        </article>
+      `).join('');
+    }
+
+    function openEventModal(i) {
+      const ev = eventsStore[i];
+      openDetailModal(ev.category + ' Event', ev.date, ev.title, [ev.desc, ev.detail]);
+    }
+
+    document.getElementById('btn-view-all-events').addEventListener('click', function() {
+      showAllEventsFlag = !showAllEventsFlag;
+      this.textContent = showAllEventsFlag ? 'SHOW FEATURED EVENTS' : 'VIEW ALL EVENTS';
+      renderEventsStore();
+    });
+
+    const addEventBtn = document.getElementById('btn-toggle-add-event');
+    const addEventForm = document.getElementById('cms-add-event-form');
+    addEventBtn.addEventListener('click', () => addEventForm.classList.toggle('hidden'));
+
+    addEventForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('ev-title-input').value.trim();
+      const desc = document.getElementById('ev-desc-input').value.trim();
+      const date = document.getElementById('ev-date-input').value.trim() || 'Date TBA • Editable';
+      const category = document.getElementById('ev-cat-input').value.trim() || 'School Event';
+      const fb = document.getElementById('ev-add-feedback');
+      if (!title || !desc) {
+        fb.classList.remove('hidden');
+        fb.textContent = 'Please enter both an event title and description.';
+        return;
+      }
+      fb.classList.add('hidden');
+      eventsStore.unshift({ date, category, title, desc, detail: desc });
+      showAllEventsFlag = true;
+      document.getElementById('btn-view-all-events').textContent = 'SHOW FEATURED EVENTS';
+      renderEventsStore();
+      addEventForm.reset();
+      addEventForm.classList.add('hidden');
+    });
+
+    renderEventsStore();
+
+    // School Notices and Announcements
+    const noticesStore = [
+      {
+        category: 'Academic',
+        pubDate: 'Notice • Demonstration',
+        title: 'Academic Term & Assessment Notice',
+        summary: 'Official academic schedule and study guidelines for students. Confirm exact dates with school administration.',
+        fullText: 'Students and parents should consult official academic circulars issued by the school for term dates, continuous assessments, and examination schedules.'
+      },
+      {
+        category: 'Parents',
+        pubDate: 'Notice • Demonstration',
+        title: 'Parent Information & Communication Circular',
+        summary: 'Guidance for parents and guardians regarding school visits, student support, and official correspondence.',
+        fullText: 'All official parent notices and circulars are issued through verified school communication channels.'
+      },
+      {
+        category: 'School Updates',
+        pubDate: 'Notice • Demonstration',
+        title: 'Institutional Website & Resource Updates',
+        summary: 'Verified school documents, fee schedules, and calendar updates will be posted as supplied by the school.',
+        fullText: 'Demonstration notice for institutional updates at St. Pius Uriri Boys&rsquo; High School, Uriri, Migori County.'
+      }
+    ];
+
+    let activeNoticeFilter = 'All';
+
+    function renderNoticesStore() {
+      const container = document.getElementById('notices-container');
+      const list = activeNoticeFilter === 'All'
+        ? noticesStore
+        : noticesStore.filter((n) => n.category === activeNoticeFilter);
+
+      container.innerHTML = list.map((n) => {
+        const realIdx = noticesStore.indexOf(n);
+        return `
+          <article class="bg-white border border-ivory-300 p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[10px] uppercase tracking-editorial">
+              <span class="text-burgundy-700 font-semibold">${n.category}</span>
+              <span class="text-charcoal-500" data-editable-slot>${n.pubDate}</span>
+            </div>
+            <h3 class="font-serif text-base sm:text-lg font-bold text-navy-900 mt-1">${n.title}</h3>
+            <p class="text-xs sm:text-sm text-charcoal-600 mt-1.5 leading-relaxed" data-editable-slot>${n.summary}</p>
+            <button type="button" onclick="openNoticeModal(${realIdx})" class="text-action-link mt-2.5">READ MORE</button>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openNoticeModal(idx) {
+      const n = noticesStore[idx];
+      openDetailModal(n.category + ' Notice', n.pubDate, n.title, [n.summary, n.fullText]);
+    }
+
+    document.querySelectorAll('.notice-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeNoticeFilter = btn.dataset.noticeFilter;
+        document.querySelectorAll('.notice-filter-btn').forEach((b) => {
+          const match = b.dataset.noticeFilter === activeNoticeFilter;
+          b.classList.toggle('bg-burgundy-700', match);
+          b.classList.toggle('text-white', match);
+          b.classList.toggle('active', match);
+          b.classList.toggle('bg-white', !match);
+          b.classList.toggle('text-navy-900', !match);
+          b.classList.toggle('border', !match);
+          b.classList.toggle('border-ivory-300', !match);
+        });
+        renderNoticesStore();
+      });
+    });
+
+    renderNoticesStore();
+
+    // Resources & Downloads (No Invented Files — Only Real File When Supplied)
+    const resourceItems = [
+      { title: 'Admission Forms', desc: 'Official admission and registration forms for students.', fileType: 'PDF', url: '' },
+      { title: 'School Fees Documents', desc: 'Approved fee structure and payment guidelines.', fileType: 'PDF', url: '' },
+      { title: 'Academic Calendars', desc: 'Official term dates and school calendar schedule.', fileType: 'PDF', url: '' },
+      { title: 'School Circulars', desc: 'Official administrative circulars and notices.', fileType: 'PDF', url: '' },
+      { title: 'Student Handbooks', desc: 'Student guidelines, code of conduct, and expectations.', fileType: 'PDF', url: '' },
+      { title: 'Parent Information & Other Documents', desc: 'Parent guidance notes and supplementary school documents.', fileType: 'PDF', url: '' }
+    ];
+
+    document.getElementById('resources-container').innerHTML = resourceItems.map((item) => `
+      <div class="bg-ivory-100 border border-ivory-300 p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] uppercase tracking-editorial text-burgundy-700 font-semibold">Official Resource</span>
+            <span class="bg-navy-900 text-gold-400 text-[10px] font-semibold px-2.5 py-0.5 uppercase tracking-wider">${item.fileType}</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-navy-900 mt-2">${item.title}</h3>
+          <p class="mt-2 text-xs sm:text-sm text-charcoal-600 leading-relaxed">${item.desc}</p>
+        </div>
+        <div class="mt-5 pt-4 border-t border-ivory-300 flex items-center justify-between gap-3">
+          ${item.url
+            ? `<a href="${item.url}" download class="btn-bordered-navy">DOWNLOAD DOCUMENT</a>`
+            : `<span class="text-[11px] text-charcoal-500 italic" data-editable-slot>File Not Yet Supplied</span>
+               <button type="button" onclick="openMissingFileModal('${item.title}')" class="btn-bordered-navy">DOWNLOAD DOCUMENT</button>`
+          }
+        </div>
+      </div>
+    `).join('');
+
+    function openMissingFileModal(title) {
+      openDetailModal(
+        'Document Status',
+        'Resources & Downloads',
+        title,
+        [
+          `No downloadable file for "${title}" has been supplied yet. Verified school documents will be linked here once provided by Uriri High School.`,
+          'Please contact the school administration using the contact details in the Contact section to request official documents directly.'
+        ]
+      );
+    }
+
+    // Gallery with Categories & Lightbox (Strictly Genuine Uploaded Photographs)
+    const galleryPhotos = [
+      {
+        src: 'band%20bus.jpg',
+        title: 'Students & School Brass Band',
+        categories: ['All', 'Students', 'Music and Performing Arts', 'School Events', 'School Transport'],
+        label: 'Students • Music & Performing Arts • School Events',
+        caption: 'Students and school brass band with the yellow school bus at Uriri High School.'
+      },
+      {
+        src: 'campus%20building.jpg',
+        title: 'School Buildings & Campus',
+        categories: ['All', 'School Campus', 'School Events'],
+        label: 'School Campus',
+        caption: 'School buildings and campus grounds at Uriri High School.'
+      },
+      {
+        src: 'outdoor%20activities.jpg',
+        title: 'Students in Outdoor Activity',
+        categories: ['All', 'Students', 'School Activities', 'Sports', 'Music and Performing Arts'],
+        label: 'School Activities • Sports • Students',
+        caption: 'Students participating in an outdoor activity at Uriri High School.'
+      },
+      {
+        src: 'bus.jpg',
+        title: 'St. Pius High School — Uriri Bus',
+        categories: ['All', 'School Transport', 'School Campus'],
+        label: 'School Transport',
+        caption: 'Yellow school bus branded St. Pius High School — Uriri.'
+      }
+    ];
+
+    let activeGalCat = 'All';
+    let currentLightboxIdx = 0;
+
+    function renderGallery() {
+      const grid = document.getElementById('gallery-grid');
+      const filtered = activeGalCat === 'All'
+        ? galleryPhotos
+        : galleryPhotos.filter((p) => p.categories.includes(activeGalCat));
+
+      grid.innerHTML = filtered.map((photo, idx) => {
+        const spanClass = idx % 2 === 0 ? 'md:col-span-7' : 'md:col-span-5';
+        const globalIdx = galleryPhotos.indexOf(photo);
+        return `
+          <figure onclick="openLightbox(${globalIdx})" class="${spanClass} bg-white border border-ivory-300 p-3 cursor-pointer editorial-frame">
+            <div class="overflow-hidden relative">
+              <img src="${photo.src}" alt="${photo.caption}" class="editorial-media w-full h-72 sm:h-80 object-cover" />
+              <span class="navy-band bottom-3 right-3 absolute bg-navy-950/90 text-gold-400 text-[10px] uppercase tracking-editorial px-3 py-1.5 border border-gold-500/50">
+                OPEN LIGHTBOX
+              </span>
+            </div>
+            <figcaption class="pt-3 px-1 flex flex-wrap items-center justify-between gap-2">
+              <span class="font-serif text-base font-bold text-navy-900">${photo.title}</span>
+              <span class="text-[10px] uppercase tracking-wider text-charcoal-500">${photo.label}</span>
+            </figcaption>
+          </figure>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.gal-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeGalCat = btn.dataset.galFilter;
+        document.querySelectorAll('.gal-btn').forEach((b) => {
+          const match = b.dataset.galFilter === activeGalCat;
+          b.classList.toggle('bg-burgundy-700', match);
+          b.classList.toggle('text-white', match);
+          b.classList.toggle('active', match);
+          b.classList.toggle('bg-white', !match);
+          b.classList.toggle('text-navy-900', !match);
+          b.classList.toggle('border', !match);
+          b.classList.toggle('border-ivory-300', !match);
+        });
+        renderGallery();
+      });
+    });
+
+    const lightboxModal = document.getElementById('lightbox-modal');
+    function openLightbox(idx) {
+      currentLightboxIdx = idx;
+      updateLightbox();
+      lightboxModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    function stepLightbox(dir) {
+      currentLightboxIdx = (currentLightboxIdx + dir + galleryPhotos.length) % galleryPhotos.length;
+      updateLightbox();
+    }
+    function updateLightbox() {
+      const p = galleryPhotos[currentLightboxIdx];
+      document.getElementById('lb-img').src = p.src;
+      document.getElementById('lb-img').alt = p.caption;
+      document.getElementById('lb-heading').textContent = p.title;
+      document.getElementById('lb-category').textContent = p.label;
+      document.getElementById('lb-desc').textContent = p.caption;
+    }
+
+    renderGallery();
+
+    // Testimonials (Approval Slots Only — Zero Fabricated Quotes)
+    const testimonialApprovalSlots = {
+      Students: {
+        status: 'Demonstration Statement',
+        slotText: '&ldquo;Structured classes, supportive guidance, and active participation in school activities help students grow in confidence and responsibility.&rdquo;',
+        holder: 'Student Voice &bull; Demonstration Entry'
+      },
+      Parents: {
+        status: 'Demonstration Statement',
+        slotText: '&ldquo;Clear communication, orderly campus routines, and a focus on discipline and learning give parents confidence in the school community.&rdquo;',
+        holder: 'Parent &amp; Guardian Voice &bull; Demonstration Entry'
+      },
+      Teachers: {
+        status: 'Demonstration Statement',
+        slotText: '&ldquo;A shared commitment to preparation, mentorship, and student accountability strengthens teaching and learning across the school.&rdquo;',
+        holder: 'Teaching Staff Voice &bull; Demonstration Entry'
+      },
+      Alumni: {
+        status: 'Demonstration Statement',
+        slotText: '&ldquo;The values of discipline, perseverance, and service learned at school continue to guide former students in higher education and work.&rdquo;',
+        holder: 'Alumni Community Voice &bull; Demonstration Entry'
+      }
+    };
+
+    const testimonialBox = document.getElementById('testimonial-box');
+    function renderTestimonialSlot(group) {
+      const item = testimonialApprovalSlots[group] || testimonialApprovalSlots.Students;
+      testimonialBox.innerHTML = `
+        <span class="inline-block text-[10px] uppercase tracking-editorial font-semibold text-burgundy-700 bg-white border border-ivory-300 px-3 py-1 mb-4">
+          ${group} &bull; ${item.status}
+        </span>
+        <p class="font-serif italic text-base sm:text-lg text-navy-900 leading-relaxed max-w-3xl mx-auto">
+          ${item.slotText}
+        </p>
+        <p class="mt-4 text-xs uppercase tracking-wider font-semibold text-charcoal-600">${item.holder}</p>
+      `;
+    }
+
+    document.querySelectorAll('.test-group-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const g = btn.dataset.testGroup;
+        document.querySelectorAll('.test-group-btn').forEach((b) => {
+          const match = b.dataset.testGroup === g;
+          b.classList.toggle('bg-navy-900', match);
+          b.classList.toggle('text-white', match);
+          b.classList.toggle('active', match);
+          b.classList.toggle('text-navy-900', !match);
+        });
+        renderTestimonialSlot(g);
+      });
+    });
+
+    renderTestimonialSlot('Students');
+
+    // Detail Modal Helpers
+    const detailModal = document.getElementById('detail-modal');
+    function openDetailModal(tag, meta, title, paragraphs) {
+      document.getElementById('dm-tag').textContent = tag;
+      document.getElementById('dm-meta').textContent = meta;
+      document.getElementById('dm-title').textContent = title;
+      document.getElementById('dm-body').innerHTML = paragraphs.map((p) => `<p>${p}</p>`).join('');
+      detailModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeDetailModal() {
+      detailModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    function openPrincipalModal() {
+      openDetailModal(
+        'Office of the Principal',
+        'The Principal &bull; Uriri High School',
+        'Principal&rsquo;s Message &mdash; Uriri High School',
+        [
+          'Welcome to St. Pius Uriri Boys&rsquo; High School (Uriri High School) in Uriri, Migori County, Kenya. Guided by our motto, &ldquo;Education Is Light,&rdquo; our school community is dedicated to academic diligence, discipline, integrity, and holistic student development.',
+          'This section is structured as an editable placeholder so the school can publish the official Principal&rsquo;s address, portrait, and term remarks once approved.'
+        ]
+      );
+    }
+    function openGovernanceModal(name) {
+      openDetailModal(
+        'Institutional Governance',
+        'Uriri High School',
+        name,
+        [
+          `This ${name} applies to the St. Pius Uriri Boys&rsquo; High School website. Details submitted through online forms are handled with care for school communication and administration.`
+        ]
+      );
+    }
+
+    // Form Validation Handlers (No alert() or confirm())
+    function attachValidation(formId, msgId, checks, successFn) {
+      const form = document.getElementById(formId);
+      const msgBox = document.getElementById(msgId);
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = {};
+        for (const c of checks) {
+          const val = document.getElementById(c.id).value.trim();
+          if (c.required && !val) {
+            msgBox.className = 'p-3 border border-burgundy-700 bg-burgundy-100 text-burgundy-900 text-xs sm:text-sm';
+            msgBox.textContent = `Please complete ${c.label}.`;
+            return;
+          }
+          if (c.isEmail && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+            msgBox.className = 'p-3 border border-burgundy-700 bg-burgundy-100 text-burgundy-900 text-xs sm:text-sm';
+            msgBox.textContent = 'Please enter a valid email address.';
+            return;
+          }
+          data[c.key] = val;
+        }
+        msgBox.className = 'p-3 border border-navy-900 bg-navy-100 text-navy-950 text-xs sm:text-sm';
+        msgBox.innerHTML = successFn(data);
+        form.reset();
+      });
+    }
+
+    attachValidation('alumni-reg-form', 'alumni-form-msg', [
+      { id: 'alumni-fullname', key: 'name', label: 'your full name', required: true },
+      { id: 'alumni-cohort', key: 'cohort', label: 'your year or cohort', required: true },
+      { id: 'alumni-email-input', key: 'email', label: 'your email address', required: true, isEmail: true },
+      { id: 'alumni-phone-input', key: 'phone', label: 'your telephone number', required: true }
+    ], (d) => `<strong>Recorded:</strong> Thank you, ${d.name} (${d.cohort}). Your alumni registration details have been noted.`);
+
+    attachValidation('admissions-form', 'adm-form-msg', [
+      { id: 'adm-student-name', key: 'student', label: 'the student name', required: true },
+      { id: 'adm-guardian-name', key: 'guardian', label: 'the parent or guardian name', required: true },
+      { id: 'adm-phone', key: 'phone', label: 'a telephone number', required: true },
+      { id: 'adm-email', key: 'email', label: 'an email address', required: false, isEmail: true },
+      { id: 'adm-notes', key: 'notes', label: 'your enquiry details', required: true }
+    ], (d) => `<strong>Enquiry Logged:</strong> Thank you, ${d.guardian}. Your admissions enquiry for ${d.student} has been prepared for review.`);
+
+    attachValidation('contact-enquiry-form', 'ct-form-msg', [
+      { id: 'ct-name', key: 'name', label: 'your full name', required: true },
+      { id: 'ct-email', key: 'email', label: 'your email address', required: true, isEmail: true },
+      { id: 'ct-subject', key: 'subject', label: 'a subject', required: true },
+      { id: 'ct-message', key: 'message', label: 'your message', required: true }
+    ], (d) => `<strong>Message Prepared:</strong> Thank you, ${d.name}. Your message regarding "${d.subject}" has been validated.`);
+
+    // Accessibility Suite
+    const a11yDrawer = document.getElementById('a11y-drawer');
+    const a11yToggleBtn = document.getElementById('btn-a11y-toggle');
+    a11yToggleBtn.addEventListener('click', () => {
+      const opening = a11yDrawer.classList.contains('hidden');
+      a11yDrawer.classList.toggle('hidden');
+      a11yToggleBtn.setAttribute('aria-expanded', String(opening));
+    });
+    document.getElementById('btn-a11y-close').addEventListener('click', () => {
+      a11yDrawer.classList.add('hidden');
+      a11yToggleBtn.setAttribute('aria-expanded', 'false');
+    });
+
+    function applyTextScale(mode) {
+      document.documentElement.classList.remove('text-scale-large', 'text-scale-xlarge');
+      if (mode === 'large') document.documentElement.classList.add('text-scale-large');
+      if (mode === 'xlarge') document.documentElement.classList.add('text-scale-xlarge');
+    }
+
+    document.getElementById('opt-high-contrast').addEventListener('change', (e) => {
+      document.body.classList.toggle('mode-high-contrast', e.target.checked);
+    });
+    document.getElementById('opt-dark-mode').addEventListener('change', (e) => {
+      document.body.classList.toggle('mode-dark', e.target.checked);
+    });
+    document.getElementById('opt-reduced-motion').addEventListener('change', (e) => {
+      document.body.classList.toggle('mode-reduced-motion', e.target.checked);
+      if (e.target.checked) clearInterval(slideInterval);
+      else startSlider();
+    });
+    document.getElementById('opt-underline-links').addEventListener('change', (e) => {
+      document.body.classList.toggle('mode-underline-links', e.target.checked);
+    });
+    document.getElementById('opt-reading-spacing').addEventListener('change', (e) => {
+      document.body.classList.toggle('mode-reading-spacing', e.target.checked);
+    });
+
+    function resetAccessibilityPrefs() {
+      applyTextScale('normal');
+      ['mode-high-contrast', 'mode-dark', 'mode-reduced-motion', 'mode-underline-links', 'mode-reading-spacing']
+        .forEach((cls) => document.body.classList.remove(cls));
+      ['opt-high-contrast', 'opt-dark-mode', 'opt-reduced-motion', 'opt-underline-links', 'opt-reading-spacing']
+        .forEach((id) => { document.getElementById(id).checked = false; });
+      startSlider();
+    }
+
+    // Keyboard Controls
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeDetailModal();
+        closeMobileDrawer();
+        a11yDrawer.classList.add('hidden');
+      }
+      if (!lightboxModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') stepLightbox(1);
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+      }
+    });
+
+    // Scroll Reveal Observer
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal-section').forEach((el) => sectionObserver.observe(el));
+  </script>
+</body>
+</html>
